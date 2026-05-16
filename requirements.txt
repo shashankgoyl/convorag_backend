@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+langchain
+langchain-groq
+langchain-community
+scikit-learn
+numpy
+scipy
+joblib
+python-dotenv
+httpx
+aiofiles
+tqdm
