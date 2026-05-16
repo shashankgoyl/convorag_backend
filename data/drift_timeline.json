@@ -1,0 +1,1661 @@
+[
+  {
+    "day": 1,
+    "row_idx": 0,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.6774193548387096,
+      "formality": -0.05494337779677054,
+      "energy": 1.0
+    },
+    "message_count": 28,
+    "drifted": false,
+    "drift_magnitude": 0.0,
+    "trigger": null,
+    "top_keywords": [
+      "doing",
+      "sure",
+      "love",
+      "really",
+      "definitely"
+    ],
+    "persons_mentioned": [
+      "books",
+      "but",
+      "doing",
+      "good",
+      "hey"
+    ]
+  },
+  {
+    "day": 2,
+    "row_idx": 2,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.8518518518518519,
+      "formality": -0.026370238143535233,
+      "energy": 1.0
+    },
+    "message_count": 32,
+    "drifted": false,
+    "drift_magnitude": 0.177,
+    "trigger": null,
+    "top_keywords": [
+      "love",
+      "hi",
+      "day",
+      "fun",
+      "doing"
+    ],
+    "persons_mentioned": [
+      "aww",
+      "dogs",
+      "everglades",
+      "harry",
+      "hello"
+    ]
+  },
+  {
+    "day": 3,
+    "row_idx": 4,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.8709677419354839,
+      "formality": -0.02300318018966122,
+      "energy": 1.0
+    },
+    "message_count": 32,
+    "drifted": false,
+    "drift_magnitude": 0.019,
+    "trigger": null,
+    "top_keywords": [
+      "great",
+      "thanks",
+      "good",
+      "work",
+      "new"
+    ],
+    "persons_mentioned": [
+      "good",
+      "great",
+      "hey",
+      "how",
+      "mom"
+    ]
+  },
+  {
+    "day": 4,
+    "row_idx": 6,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.7777777777777778,
+      "formality": -0.13823251417769378,
+      "energy": 0.919761273209549
+    },
+    "message_count": 29,
+    "drifted": false,
+    "drift_magnitude": 0.169,
+    "trigger": null,
+    "top_keywords": [
+      "great",
+      "doing",
+      "like",
+      "love",
+      "sounds"
+    ],
+    "persons_mentioned": [
+      "beatles",
+      "how",
+      "name",
+      "patrick",
+      "rothfuss"
+    ]
+  },
+  {
+    "day": 5,
+    "row_idx": 8,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.803921568627451,
+      "formality": -0.019717318042351994,
+      "energy": 0.5761294261294261
+    },
+    "message_count": 63,
+    "drifted": true,
+    "drift_magnitude": 0.364,
+    "trigger": {
+      "type": "person",
+      "description": "New person mentioned: but, diana, exactly, gabaldon, great",
+      "evidence": [
+        "but",
+        "diana",
+        "exactly",
+        "gabaldon",
+        "great"
+      ]
+    },
+    "top_keywords": [
+      "love",
+      "thanks",
+      "doing",
+      "great",
+      "problem"
+    ],
+    "persons_mentioned": [
+      "but",
+      "diana",
+      "exactly",
+      "gabaldon",
+      "great"
+    ]
+  },
+  {
+    "day": 6,
+    "row_idx": 10,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.7931034482758621,
+      "formality": -0.17354512531822583,
+      "energy": 0.644017094017094
+    },
+    "message_count": 36,
+    "drifted": false,
+    "drift_magnitude": 0.168,
+    "trigger": null,
+    "top_keywords": [
+      "thanks",
+      "maybe",
+      "great",
+      "fun",
+      "love"
+    ],
+    "persons_mentioned": [
+      "buddy",
+      "dad",
+      "maybe",
+      "mittens",
+      "nice"
+    ]
+  },
+  {
+    "day": 7,
+    "row_idx": 12,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.8181818181818182,
+      "formality": 0.05829863176680547,
+      "energy": 1.0
+    },
+    "message_count": 28,
+    "drifted": true,
+    "drift_magnitude": 0.426,
+    "trigger": {
+      "type": "person",
+      "description": "New person mentioned: austen, but, dancing, friends, good",
+      "evidence": [
+        "austen",
+        "but",
+        "dancing",
+        "friends",
+        "good"
+      ]
+    },
+    "top_keywords": [
+      "great",
+      "know",
+      "fun",
+      "going",
+      "family"
+    ],
+    "persons_mentioned": [
+      "austen",
+      "but",
+      "dancing",
+      "friends",
+      "good"
+    ]
+  },
+  {
+    "day": 8,
+    "row_idx": 14,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.84,
+      "formality": 0.08345239447396895,
+      "energy": 1.0
+    },
+    "message_count": 38,
+    "drifted": false,
+    "drift_magnitude": 0.033,
+    "trigger": null,
+    "top_keywords": [
+      "lucky",
+      "living",
+      "job",
+      "love",
+      "teacher"
+    ],
+    "persons_mentioned": [
+      "aquarium",
+      "brother",
+      "georgia",
+      "have",
+      "sharks"
+    ]
+  },
+  {
+    "day": 9,
+    "row_idx": 16,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.5757575757575758,
+      "formality": 0.07029001814708234,
+      "energy": 1.0
+    },
+    "message_count": 29,
+    "drifted": false,
+    "drift_magnitude": 0.265,
+    "trigger": null,
+    "top_keywords": [
+      "like",
+      "thanks",
+      "love",
+      "doing",
+      "great"
+    ],
+    "persons_mentioned": [
+      "everyone",
+      "hello",
+      "how",
+      "knives",
+      "thanks"
+    ]
+  },
+  {
+    "day": 10,
+    "row_idx": 18,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.8709677419354839,
+      "formality": -0.013874436351023239,
+      "energy": 1.0
+    },
+    "message_count": 30,
+    "drifted": true,
+    "drift_magnitude": 0.307,
+    "trigger": {
+      "type": "person",
+      "description": "New person mentioned: australian, fourth, friend, happy",
+      "evidence": [
+        "australian",
+        "fourth",
+        "friend",
+        "happy"
+      ]
+    },
+    "top_keywords": [
+      "dog",
+      "great",
+      "love",
+      "sounds",
+      "nice"
+    ],
+    "persons_mentioned": [
+      "australian",
+      "fourth",
+      "friend",
+      "happy",
+      "hello"
+    ]
+  },
+  {
+    "day": 11,
+    "row_idx": 20,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 1.0,
+      "formality": -0.02462346616325358,
+      "energy": 1.0
+    },
+    "message_count": 35,
+    "drifted": false,
+    "drift_magnitude": 0.129,
+    "trigger": null,
+    "top_keywords": [
+      "think",
+      "hi",
+      "great",
+      "fun",
+      "love"
+    ],
+    "persons_mentioned": [
+      "and",
+      "buddy",
+      "florida",
+      "friend",
+      "great"
+    ]
+  },
+  {
+    "day": 12,
+    "row_idx": 22,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 1.0,
+      "formality": -0.010330578512396695,
+      "energy": 1.0
+    },
+    "message_count": 37,
+    "drifted": false,
+    "drift_magnitude": 0.014,
+    "trigger": null,
+    "top_keywords": [
+      "like",
+      "games",
+      "hello",
+      "nice",
+      "fun"
+    ],
+    "persons_mentioned": [
+      "bye",
+      "fallout",
+      "hello",
+      "how",
+      "john"
+    ]
+  },
+  {
+    "day": 13,
+    "row_idx": 24,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.8947368421052632,
+      "formality": -0.017798304141072096,
+      "energy": 1.0
+    },
+    "message_count": 40,
+    "drifted": false,
+    "drift_magnitude": 0.106,
+    "trigger": null,
+    "top_keywords": [
+      "love",
+      "books",
+      "read",
+      "walks",
+      "favorite"
+    ],
+    "persons_mentioned": [
+      "dean",
+      "exactly",
+      "follett",
+      "great",
+      "have"
+    ]
+  },
+  {
+    "day": 14,
+    "row_idx": 26,
+    "label": "positive & reflective",
+    "tone": {
+      "mood": 0.8461538461538461,
+      "formality": -0.03384006663890046,
+      "energy": -0.15509838998211092
+    },
+    "message_count": 43,
+    "drifted": true,
+    "drift_magnitude": 1.156,
+    "trigger": {
+      "type": "person",
+      "description": "New person mentioned: austen, catfish, charles, dickens, hello",
+      "evidence": [
+        "austen",
+        "catfish",
+        "charles",
+        "dickens",
+        "hello"
+      ]
+    },
+    "top_keywords": [
+      "like",
+      "good",
+      "great",
+      "favorite",
+      "read"
+    ],
+    "persons_mentioned": [
+      "austen",
+      "catfish",
+      "charles",
+      "dickens",
+      "hello"
+    ]
+  },
+  {
+    "day": 15,
+    "row_idx": 28,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.7391304347826086,
+      "formality": -0.14561672967863895,
+      "energy": 0.9109181141439207
+    },
+    "message_count": 31,
+    "drifted": true,
+    "drift_magnitude": 1.077,
+    "trigger": {
+      "type": "person",
+      "description": "New person mentioned: awesome, dad, dogs, friend, great",
+      "evidence": [
+        "awesome",
+        "dad",
+        "dogs",
+        "friend",
+        "great"
+      ]
+    },
+    "top_keywords": [
+      "cook",
+      "food",
+      "like",
+      "love",
+      "favorite"
+    ],
+    "persons_mentioned": [
+      "awesome",
+      "dad",
+      "dogs",
+      "friend",
+      "great"
+    ]
+  },
+  {
+    "day": 16,
+    "row_idx": 30,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.6296296296296297,
+      "formality": -0.03219394753786288,
+      "energy": 1.0
+    },
+    "message_count": 33,
+    "drifted": false,
+    "drift_magnitude": 0.181,
+    "trigger": null,
+    "top_keywords": [
+      "thanks",
+      "like",
+      "work",
+      "fun",
+      "lot"
+    ],
+    "persons_mentioned": [
+      "but",
+      "cleaning",
+      "everyone",
+      "girlfriend",
+      "hey"
+    ]
+  },
+  {
+    "day": 17,
+    "row_idx": 32,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 1.0,
+      "formality": 0.06050785686984889,
+      "energy": 0.6089423076923077
+    },
+    "message_count": 40,
+    "drifted": true,
+    "drift_magnitude": 0.547,
+    "trigger": {
+      "type": "person",
+      "description": "New person mentioned: beatles, brother, cool, have",
+      "evidence": [
+        "beatles",
+        "brother",
+        "cool",
+        "have"
+      ]
+    },
+    "top_keywords": [
+      "living",
+      "doing",
+      "best",
+      "cool",
+      "hi"
+    ],
+    "persons_mentioned": [
+      "beatles",
+      "brother",
+      "cool",
+      "have",
+      "hey"
+    ]
+  },
+  {
+    "day": 18,
+    "row_idx": 34,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.7435897435897436,
+      "formality": -0.12045610425240055,
+      "energy": 0.547032967032967
+    },
+    "message_count": 35,
+    "drifted": true,
+    "drift_magnitude": 0.32,
+    "trigger": {
+      "type": "person",
+      "description": "New person mentioned: are, bollywood, bride, harry",
+      "evidence": [
+        "are",
+        "bollywood",
+        "bride",
+        "harry"
+      ]
+    },
+    "top_keywords": [
+      "love",
+      "romantic",
+      "thanks",
+      "great",
+      "romantic comedies"
+    ],
+    "persons_mentioned": [
+      "are",
+      "bollywood",
+      "bride",
+      "harry",
+      "have"
+    ]
+  },
+  {
+    "day": 19,
+    "row_idx": 36,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.8787878787878788,
+      "formality": -0.12251700373857033,
+      "energy": 1.0
+    },
+    "message_count": 32,
+    "drifted": true,
+    "drift_magnitude": 0.473,
+    "trigger": {
+      "type": "person",
+      "description": "New person mentioned: congrats, doing, hannah, hey, how",
+      "evidence": [
+        "congrats",
+        "doing",
+        "hannah",
+        "hey",
+        "how"
+      ]
+    },
+    "top_keywords": [
+      "thanks",
+      "love",
+      "great",
+      "really",
+      "hey"
+    ],
+    "persons_mentioned": [
+      "congrats",
+      "doing",
+      "hannah",
+      "hey",
+      "how"
+    ]
+  },
+  {
+    "day": 20,
+    "row_idx": 38,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 1.0,
+      "formality": -0.03055585078116697,
+      "energy": 1.0
+    },
+    "message_count": 32,
+    "drifted": false,
+    "drift_magnitude": 0.152,
+    "trigger": null,
+    "top_keywords": [
+      "love",
+      "doing",
+      "hi",
+      "like",
+      "couch"
+    ],
+    "persons_mentioned": [
+      "awesome",
+      "cole",
+      "great",
+      "how",
+      "kendrick"
+    ]
+  },
+  {
+    "day": 21,
+    "row_idx": 40,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.95,
+      "formality": -0.030381944444444448,
+      "energy": 0.981555944055944
+    },
+    "message_count": 44,
+    "drifted": false,
+    "drift_magnitude": 0.053,
+    "trigger": null,
+    "top_keywords": [
+      "love",
+      "great",
+      "cat",
+      "really",
+      "hope"
+    ],
+    "persons_mentioned": [
+      "awesome",
+      "bride",
+      "fitzgerald",
+      "for",
+      "gatsby"
+    ]
+  },
+  {
+    "day": 22,
+    "row_idx": 42,
+    "label": "curious & energetic",
+    "tone": {
+      "mood": 0.17647058823529413,
+      "formality": -0.02890849186948666,
+      "energy": 0.5282744282744284
+    },
+    "message_count": 37,
+    "drifted": true,
+    "drift_magnitude": 0.897,
+    "trigger": {
+      "type": "person",
+      "description": "New person mentioned: but, can, civil, friend, have",
+      "evidence": [
+        "but",
+        "can",
+        "civil",
+        "friend",
+        "have"
+      ]
+    },
+    "top_keywords": [
+      "thanks",
+      "problem",
+      "like",
+      "really",
+      "interesting"
+    ],
+    "persons_mentioned": [
+      "but",
+      "can",
+      "civil",
+      "friend",
+      "have"
+    ]
+  },
+  {
+    "day": 23,
+    "row_idx": 44,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.8285714285714286,
+      "formality": -0.046191316032585875,
+      "energy": 0.5434065934065934
+    },
+    "message_count": 35,
+    "drifted": true,
+    "drift_magnitude": 0.653,
+    "trigger": {
+      "type": "person",
+      "description": "New person mentioned: brother, hello, hey, sushi, sweden",
+      "evidence": [
+        "brother",
+        "hello",
+        "hey",
+        "sushi",
+        "sweden"
+      ]
+    },
+    "top_keywords": [
+      "sure",
+      "yeah",
+      "cool",
+      "great",
+      "play"
+    ],
+    "persons_mentioned": [
+      "brother",
+      "hello",
+      "hey",
+      "sushi",
+      "sweden"
+    ]
+  },
+  {
+    "day": 24,
+    "row_idx": 46,
+    "label": "positive & playful",
+    "tone": {
+      "mood": 0.6363636363636364,
+      "formality": -0.11839244006550512,
+      "energy": 0.37769230769230766
+    },
+    "message_count": 25,
+    "drifted": false,
+    "drift_magnitude": 0.264,
+    "trigger": null,
+    "top_keywords": [
+      "sure",
+      "love",
+      "favorite",
+      "think",
+      "rewarding"
+    ],
+    "persons_mentioned": [
+      "awh",
+      "california",
+      "chicago",
+      "city",
+      "friend"
+    ]
+  },
+  {
+    "day": 25,
+    "row_idx": 48,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.8709677419354839,
+      "formality": -0.022041482069254336,
+      "energy": 1.0
+    },
+    "message_count": 30,
+    "drifted": true,
+    "drift_magnitude": 0.672,
+    "trigger": {
+      "type": "person",
+      "description": "New person mentioned: aww, dogs, exactly, have, how",
+      "evidence": [
+        "aww",
+        "dogs",
+        "exactly",
+        "have",
+        "how"
+      ]
+    },
+    "top_keywords": [
+      "yeah",
+      "love",
+      "pets",
+      "great",
+      "child"
+    ],
+    "persons_mentioned": [
+      "aww",
+      "dogs",
+      "exactly",
+      "have",
+      "how"
+    ]
+  },
+  {
+    "day": 26,
+    "row_idx": 50,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.5862068965517241,
+      "formality": 0.07806581937547345,
+      "energy": 1.0
+    },
+    "message_count": 28,
+    "drifted": true,
+    "drift_magnitude": 0.302,
+    "trigger": {
+      "type": "person",
+      "description": "New person mentioned: california, civil, dad, disney, doing",
+      "evidence": [
+        "california",
+        "civil",
+        "dad",
+        "disney",
+        "doing"
+      ]
+    },
+    "top_keywords": [
+      "doing",
+      "love",
+      "thank",
+      "good",
+      "hello"
+    ],
+    "persons_mentioned": [
+      "california",
+      "civil",
+      "dad",
+      "disney",
+      "doing"
+    ]
+  },
+  {
+    "day": 27,
+    "row_idx": 52,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.8,
+      "formality": -0.042694405092278134,
+      "energy": 1.0
+    },
+    "message_count": 33,
+    "drifted": false,
+    "drift_magnitude": 0.246,
+    "trigger": null,
+    "top_keywords": [
+      "like",
+      "really",
+      "lucky",
+      "great",
+      "thank"
+    ],
+    "persons_mentioned": [
+      "aww",
+      "exactly",
+      "hey",
+      "mom",
+      "oliver"
+    ]
+  },
+  {
+    "day": 28,
+    "row_idx": 54,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.6551724137931034,
+      "formality": -0.029207473462272156,
+      "energy": 1.0
+    },
+    "message_count": 22,
+    "drifted": false,
+    "drift_magnitude": 0.145,
+    "trigger": null,
+    "top_keywords": [
+      "favorite",
+      "love",
+      "thanks",
+      "favorite color",
+      "color"
+    ],
+    "persons_mentioned": [
+      "boston",
+      "dad",
+      "good",
+      "jam",
+      "maybe"
+    ]
+  },
+  {
+    "day": 29,
+    "row_idx": 56,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.9393939393939394,
+      "formality": -0.033262140681348695,
+      "energy": 0.5154885654885656
+    },
+    "message_count": 37,
+    "drifted": true,
+    "drift_magnitude": 0.562,
+    "trigger": {
+      "type": "person",
+      "description": "New person mentioned: beastie, beatles, boys, fantasy, great",
+      "evidence": [
+        "beastie",
+        "beatles",
+        "boys",
+        "fantasy",
+        "great"
+      ]
+    },
+    "top_keywords": [
+      "good",
+      "music",
+      "play",
+      "great",
+      "love"
+    ],
+    "persons_mentioned": [
+      "beastie",
+      "beatles",
+      "boys",
+      "fantasy",
+      "great"
+    ]
+  },
+  {
+    "day": 30,
+    "row_idx": 58,
+    "label": "positive & playful",
+    "tone": {
+      "mood": 0.7419354838709677,
+      "formality": -0.11388832396664698,
+      "energy": 0.3934615384615384
+    },
+    "message_count": 40,
+    "drifted": false,
+    "drift_magnitude": 0.246,
+    "trigger": null,
+    "top_keywords": [
+      "great",
+      "like",
+      "hi",
+      "love",
+      "book"
+    ],
+    "persons_mentioned": [
+      "definitely",
+      "fitzgerald",
+      "gatsby",
+      "great",
+      "hannah"
+    ]
+  },
+  {
+    "day": 31,
+    "row_idx": 60,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.7142857142857143,
+      "formality": 0.06994328922495274,
+      "energy": 0.9694570135746607
+    },
+    "message_count": 34,
+    "drifted": true,
+    "drift_magnitude": 0.605,
+    "trigger": {
+      "type": "person",
+      "description": "New person mentioned: and, buddy, hello",
+      "evidence": [
+        "and",
+        "buddy",
+        "hello"
+      ]
+    },
+    "top_keywords": [
+      "thanks",
+      "love",
+      "sure",
+      "good",
+      "great"
+    ],
+    "persons_mentioned": [
+      "and",
+      "buddy",
+      "definitely",
+      "great",
+      "hello"
+    ]
+  },
+  {
+    "day": 32,
+    "row_idx": 62,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.84,
+      "formality": -0.14797199101598627,
+      "energy": 1.0
+    },
+    "message_count": 31,
+    "drifted": false,
+    "drift_magnitude": 0.253,
+    "trigger": null,
+    "top_keywords": [
+      "country",
+      "love",
+      "nice",
+      "fun",
+      "like"
+    ],
+    "persons_mentioned": [
+      "hello",
+      "hey",
+      "how",
+      "nice",
+      "same"
+    ]
+  },
+  {
+    "day": 33,
+    "row_idx": 64,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.9428571428571428,
+      "formality": -0.04418634010857214,
+      "energy": 0.49358974358974356
+    },
+    "message_count": 36,
+    "drifted": true,
+    "drift_magnitude": 0.527,
+    "trigger": {
+      "type": "person",
+      "description": "New person mentioned: always, buddy, don, friend, have",
+      "evidence": [
+        "always",
+        "buddy",
+        "don",
+        "friend",
+        "have"
+      ]
+    },
+    "top_keywords": [
+      "love",
+      "great",
+      "nice",
+      "glad",
+      "thanks"
+    ],
+    "persons_mentioned": [
+      "always",
+      "buddy",
+      "don",
+      "friend",
+      "have"
+    ]
+  },
+  {
+    "day": 34,
+    "row_idx": 66,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.8974358974358975,
+      "formality": -0.02625723801495281,
+      "energy": 1.0
+    },
+    "message_count": 29,
+    "drifted": true,
+    "drift_magnitude": 0.509,
+    "trigger": {
+      "type": "person",
+      "description": "New person mentioned: bruno, but, doctor, funk, good",
+      "evidence": [
+        "bruno",
+        "but",
+        "doctor",
+        "funk",
+        "good"
+      ]
+    },
+    "top_keywords": [
+      "work",
+      "fun",
+      "love",
+      "ve",
+      "try"
+    ],
+    "persons_mentioned": [
+      "bruno",
+      "but",
+      "doctor",
+      "funk",
+      "good"
+    ]
+  },
+  {
+    "day": 35,
+    "row_idx": 68,
+    "label": "positive",
+    "tone": {
+      "mood": 0.8823529411764706,
+      "formality": -0.03747051951773237,
+      "energy": -0.1384615384615385
+    },
+    "message_count": 52,
+    "drifted": true,
+    "drift_magnitude": 1.139,
+    "trigger": {
+      "type": "person",
+      "description": "New person mentioned: arnold, eagles, earth, follett",
+      "evidence": [
+        "arnold",
+        "eagles",
+        "earth",
+        "follett"
+      ]
+    },
+    "top_keywords": [
+      "yeah",
+      "like",
+      "great",
+      "favorite",
+      "imagine"
+    ],
+    "persons_mentioned": [
+      "arnold",
+      "doctor",
+      "eagles",
+      "earth",
+      "follett"
+    ]
+  },
+  {
+    "day": 36,
+    "row_idx": 70,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.8260869565217391,
+      "formality": -0.17486149584487537,
+      "energy": 1.0
+    },
+    "message_count": 23,
+    "drifted": true,
+    "drift_magnitude": 1.148,
+    "trigger": {
+      "type": "person",
+      "description": "New person mentioned: austin, awesome, david, hey, how",
+      "evidence": [
+        "austin",
+        "awesome",
+        "david",
+        "hey",
+        "how"
+      ]
+    },
+    "top_keywords": [
+      "rose",
+      "like",
+      "sounds",
+      "music",
+      "great"
+    ],
+    "persons_mentioned": [
+      "austin",
+      "awesome",
+      "david",
+      "hey",
+      "how"
+    ]
+  },
+  {
+    "day": 37,
+    "row_idx": 72,
+    "label": "positive & playful",
+    "tone": {
+      "mood": 0.8888888888888888,
+      "formality": -0.034339098598661785,
+      "energy": 0.22019230769230774
+    },
+    "message_count": 40,
+    "drifted": true,
+    "drift_magnitude": 0.795,
+    "trigger": {
+      "type": "person",
+      "description": "New person mentioned: and, dogs, exactly, hello",
+      "evidence": [
+        "and",
+        "dogs",
+        "exactly",
+        "hello"
+      ]
+    },
+    "top_keywords": [
+      "fun",
+      "love",
+      "like",
+      "work",
+      "great"
+    ],
+    "persons_mentioned": [
+      "and",
+      "dogs",
+      "exactly",
+      "hello",
+      "how"
+    ]
+  },
+  {
+    "day": 38,
+    "row_idx": 74,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.8064516129032258,
+      "formality": -0.03061224489795918,
+      "energy": 1.0
+    },
+    "message_count": 31,
+    "drifted": true,
+    "drift_magnitude": 0.784,
+    "trigger": {
+      "type": "person",
+      "description": "New person mentioned: bridgers, brother, chinese, good",
+      "evidence": [
+        "bridgers",
+        "brother",
+        "chinese",
+        "good"
+      ]
+    },
+    "top_keywords": [
+      "love",
+      "music",
+      "good",
+      "awesome",
+      "family"
+    ],
+    "persons_mentioned": [
+      "and",
+      "bridgers",
+      "brother",
+      "chinese",
+      "good"
+    ]
+  },
+  {
+    "day": 39,
+    "row_idx": 76,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.9534883720930233,
+      "formality": -0.009789333542172448,
+      "energy": 1.0
+    },
+    "message_count": 42,
+    "drifted": false,
+    "drift_magnitude": 0.149,
+    "trigger": null,
+    "top_keywords": [
+      "great",
+      "like",
+      "love",
+      "hobbies",
+      "lot"
+    ],
+    "persons_mentioned": [
+      "beatles",
+      "hello",
+      "hey",
+      "how",
+      "led"
+    ]
+  },
+  {
+    "day": 40,
+    "row_idx": 78,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.8518518518518519,
+      "formality": 0.0763814297648884,
+      "energy": 1.0
+    },
+    "message_count": 32,
+    "drifted": false,
+    "drift_magnitude": 0.133,
+    "trigger": null,
+    "top_keywords": [
+      "period",
+      "time",
+      "renaissance",
+      "renaissance period",
+      "thanks"
+    ],
+    "persons_mentioned": [
+      "etsy",
+      "friend",
+      "good",
+      "hey",
+      "how"
+    ]
+  },
+  {
+    "day": 41,
+    "row_idx": 80,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.7142857142857143,
+      "formality": -0.016288809159454583,
+      "energy": 0.8702797202797203
+    },
+    "message_count": 44,
+    "drifted": false,
+    "drift_magnitude": 0.211,
+    "trigger": null,
+    "top_keywords": [
+      "like",
+      "love",
+      "favorite",
+      "things",
+      "good"
+    ],
+    "persons_mentioned": [
+      "avett",
+      "brothers",
+      "but",
+      "doing",
+      "hello"
+    ]
+  },
+  {
+    "day": 42,
+    "row_idx": 82,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 1.0,
+      "formality": -0.04328254847645429,
+      "energy": 1.0
+    },
+    "message_count": 27,
+    "drifted": true,
+    "drift_magnitude": 0.315,
+    "trigger": {
+      "type": "person",
+      "description": "New person mentioned: have, hey, how, pad",
+      "evidence": [
+        "have",
+        "hey",
+        "how",
+        "pad"
+      ]
+    },
+    "top_keywords": [
+      "hello",
+      "great",
+      "welcome",
+      "thanks",
+      "hey"
+    ],
+    "persons_mentioned": [
+      "have",
+      "hello",
+      "hey",
+      "how",
+      "pad"
+    ]
+  },
+  {
+    "day": 43,
+    "row_idx": 84,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.8285714285714286,
+      "formality": -0.027812388750445,
+      "energy": 0.6207196029776675
+    },
+    "message_count": 31,
+    "drifted": true,
+    "drift_magnitude": 0.417,
+    "trigger": {
+      "type": "person",
+      "description": "New person mentioned: allie, dad, girlfriend, good",
+      "evidence": [
+        "allie",
+        "dad",
+        "girlfriend",
+        "good"
+      ]
+    },
+    "top_keywords": [
+      "good",
+      "love",
+      "fun",
+      "great",
+      "glad"
+    ],
+    "persons_mentioned": [
+      "allie",
+      "dad",
+      "girlfriend",
+      "good",
+      "have"
+    ]
+  },
+  {
+    "day": 44,
+    "row_idx": 86,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.7,
+      "formality": -0.03198464736926276,
+      "energy": 1.0
+    },
+    "message_count": 30,
+    "drifted": true,
+    "drift_magnitude": 0.401,
+    "trigger": {
+      "type": "person",
+      "description": "New person mentioned: and, doing, economics, hello, how",
+      "evidence": [
+        "and",
+        "doing",
+        "economics",
+        "hello",
+        "how"
+      ]
+    },
+    "top_keywords": [
+      "thanks",
+      "sure",
+      "hope",
+      "great",
+      "really"
+    ],
+    "persons_mentioned": [
+      "and",
+      "doing",
+      "economics",
+      "hello",
+      "how"
+    ]
+  },
+  {
+    "day": 45,
+    "row_idx": 88,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.9310344827586207,
+      "formality": -0.02356489772834386,
+      "energy": 1.0
+    },
+    "message_count": 36,
+    "drifted": false,
+    "drift_magnitude": 0.231,
+    "trigger": null,
+    "top_keywords": [
+      "great",
+      "thanks",
+      "play",
+      "love",
+      "start"
+    ],
+    "persons_mentioned": [
+      "amazing",
+      "everyone",
+      "grace",
+      "have",
+      "hello"
+    ]
+  },
+  {
+    "day": 46,
+    "row_idx": 90,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.6666666666666666,
+      "formality": -0.020286507911738087,
+      "energy": 0.4684615384615385
+    },
+    "message_count": 25,
+    "drifted": true,
+    "drift_magnitude": 0.594,
+    "trigger": {
+      "type": "person",
+      "description": "New person mentioned: call, doctor, duty, father, mario",
+      "evidence": [
+        "call",
+        "doctor",
+        "duty",
+        "father",
+        "mario"
+      ]
+    },
+    "top_keywords": [
+      "game",
+      "love",
+      "really",
+      "fear",
+      "favorite"
+    ],
+    "persons_mentioned": [
+      "call",
+      "doctor",
+      "duty",
+      "father",
+      "mario"
+    ]
+  },
+  {
+    "day": 47,
+    "row_idx": 92,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.9285714285714286,
+      "formality": -0.14460813911363363,
+      "energy": 1.0
+    },
+    "message_count": 39,
+    "drifted": true,
+    "drift_magnitude": 0.605,
+    "trigger": {
+      "type": "person",
+      "description": "New person mentioned: alpacas, great, hello, hey, how",
+      "evidence": [
+        "alpacas",
+        "great",
+        "hello",
+        "hey",
+        "how"
+      ]
+    },
+    "top_keywords": [
+      "fun",
+      "love",
+      "sounds",
+      "alpacas",
+      "nice"
+    ],
+    "persons_mentioned": [
+      "alpacas",
+      "great",
+      "hello",
+      "hey",
+      "how"
+    ]
+  },
+  {
+    "day": 48,
+    "row_idx": 94,
+    "label": "positive & energetic",
+    "tone": {
+      "mood": 0.85,
+      "formality": -0.101427498121713,
+      "energy": 0.778887070376432
+    },
+    "message_count": 47,
+    "drifted": false,
+    "drift_magnitude": 0.239,
+    "trigger": null,
+    "top_keywords": [
+      "love",
+      "fun",
+      "awesome",
+      "sure",
+      "like"
+    ],
+    "persons_mentioned": [
+      "awesome",
+      "but",
+      "friend",
+      "great",
+      "hello"
+    ]
+  },
+  {
+    "day": 49,
+    "row_idx": 96,
+    "label": "positive & reflective",
+    "tone": {
+      "mood": 0.7647058823529411,
+      "formality": -0.024212293388429746,
+      "energy": -0.24052197802197797
+    },
+    "message_count": 28,
+    "drifted": true,
+    "drift_magnitude": 1.026,
+    "trigger": {
+      "type": "person",
+      "description": "New person mentioned: aww, boyfriend, corky, hatha",
+      "evidence": [
+        "aww",
+        "boyfriend",
+        "corky",
+        "hatha"
+      ]
+    },
+    "top_keywords": [
+      "yoga",
+      "like",
+      "work",
+      "hey",
+      "breed"
+    ],
+    "persons_mentioned": [
+      "aww",
+      "boyfriend",
+      "corky",
+      "great",
+      "hatha"
+    ]
+  },
+  {
+    "day": 50,
+    "row_idx": 98,
+    "label": "positive & playful",
+    "tone": {
+      "mood": 0.7297297297297297,
+      "formality": 0.0619068873838033,
+      "energy": 0.31008316008316006
+    },
+    "message_count": 37,
+    "drifted": true,
+    "drift_magnitude": 0.558,
+    "trigger": {
+      "type": "person",
+      "description": "New person mentioned: civil, friend, good, have, maybe",
+      "evidence": [
+        "civil",
+        "friend",
+        "good",
+        "have",
+        "maybe"
+      ]
+    },
+    "top_keywords": [
+      "love",
+      "like",
+      "really",
+      "good",
+      "ve"
+    ],
+    "persons_mentioned": [
+      "civil",
+      "friend",
+      "good",
+      "have",
+      "maybe"
+    ]
+  }
+]

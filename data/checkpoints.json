@@ -1,0 +1,1972 @@
+[
+  {
+    "checkpoint_id": "topic_0001",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 0,
+    "end_msg_idx": 120,
+    "topic_number": 1,
+    "window_number": null,
+    "summary": "The conversation covers various topics, including moving to a new city, hobbies, and interests, with User 1 and User 2 discussing their passions, such as culinary dreams, music, and reading. Key information shared includes User 1's plans to move to Portland, Oregon, and User 2's love for Portland, having originally been from there. The conversation also touches on other topics like pets, outdoor activities, and jobs, with User 1 mentioning being a children's librarian. Notable moments include the exchange of recommendations, such as visiting Powell's Books in Portland. The conversation is casual and friendly, with users sharing their experiences and interests.",
+    "key_themes": [
+      "hobbies",
+      "moving to a new city",
+      "personal interests",
+      "jobs and careers",
+      "friendship and conversation"
+    ],
+    "message_count": 120
+  },
+  {
+    "checkpoint_id": "topic_0002",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 120,
+    "end_msg_idx": 150,
+    "topic_number": 2,
+    "window_number": null,
+    "summary": "The main topic discussed in this conversation segment is the users' daily lives, including their work, studies, and personal interests. User 1 is studying computer science and taking care of their dog, while User 2 owns a gym and has a family. They share their experiences and offer encouragement, with User 2 also discussing their past career as a computer programmer. The conversation is friendly and supportive, with no major decisions or plans made. The users also discuss cooking, with User 1 sharing their experience making lasagna.",
+    "key_themes": [
+      "daily life",
+      "work and studies",
+      "personal interests",
+      "family and relationships",
+      "health and wellness",
+      "cooking and food"
+    ],
+    "message_count": 30
+  },
+  {
+    "checkpoint_id": "topic_0003",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 150,
+    "end_msg_idx": 180,
+    "topic_number": 3,
+    "window_number": null,
+    "summary": "The main topic discussed in this conversation segment is getting to know each other, with User 1 and User 2 sharing information about their lives, hobbies, and interests. They discover a shared love for reading, particularly historical fiction and romance novels, and discuss their favorite books and authors. User 1 invites User 2 to visit them and go hiking, highlighting their beautiful surroundings. They also express their excitement for the next book in the Outlander series by Diana Gabaldon. A connection is formed between the two users through their shared interests and friendly conversation.",
+    "key_themes": [
+      "friendship",
+      "hobbies",
+      "reading",
+      "family",
+      "outdoor activities",
+      "personal connections"
+    ],
+    "message_count": 30
+  },
+  {
+    "checkpoint_id": "topic_0004",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 180,
+    "end_msg_idx": 330,
+    "topic_number": 4,
+    "window_number": null,
+    "summary": "The conversation between User 1 and User 2 covers various topics, including their hobbies, interests, and daily lives. User 2 shares their passion for fishing, photography, and singing, while User 1 discusses their love for dancing salsa and reading Jane Austen novels. The conversation is casual and friendly, with both users showing interest in each other's lives and sharing words of encouragement. They also discuss their plans and goals, such as User 2's potential college plans to study photography. The conversation is filled with positive and supportive interactions.",
+    "key_themes": [
+      "hobbies",
+      "interests",
+      "photography",
+      "music",
+      "reading",
+      "family",
+      "personal growth"
+    ],
+    "message_count": 150
+  },
+  {
+    "checkpoint_id": "topic_0005",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 330,
+    "end_msg_idx": 360,
+    "topic_number": 5,
+    "window_number": null,
+    "summary": "The main topics discussed in this conversation segment are the users' dogs and their love for walking them, as well as scuba diving and the users' interest in exploring different diving locations. The users shared information about their dogs, including breeds and favorite activities, and discussed scuba diving locations such as the Maldives and the Florida Keys. User 1 expressed interest in getting scuba diving certification and potentially visiting the Florida Keys or the Maldives in the future. The conversation was casual and friendly, with the users bonding over their shared love of dogs and scuba diving.",
+    "key_themes": [
+      "dogs",
+      "scuba diving",
+      "outdoor activities",
+      "travel",
+      "friendship",
+      "hobbies"
+    ],
+    "message_count": 30
+  },
+  {
+    "checkpoint_id": "topic_0006",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 360,
+    "end_msg_idx": 410,
+    "topic_number": 6,
+    "window_number": null,
+    "summary": "The main topic discussed is the users' shared interests and hobbies, including diving, walking dogs, hiking, biking, and watching movies. Key information shared includes their favorite activities, pets, and family members. The users also made plans to hang out and get to know each other better, and they discovered several common interests, such as playing video games and watching action movies. They found that they have similar tastes in games and movies, and they both enjoy outdoor activities. The conversation is casual and friendly, with the users exchanging information and building a connection.",
+    "key_themes": [
+      "friendship",
+      "hobbies",
+      "family",
+      "outdoor activities",
+      "movies",
+      "gaming"
+    ],
+    "message_count": 50
+  },
+  {
+    "checkpoint_id": "topic_0007",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 410,
+    "end_msg_idx": 455,
+    "topic_number": 7,
+    "window_number": null,
+    "summary": "The main topics discussed in this conversation segment include hobbies, work, and favorite activities, with users sharing their interests in cooking, walking, reading, and playing video games. Key information shared includes User 2's job as a cake decorator and their favorite things to bake, as well as both users' love for reading and the outdoors. The conversation is casual and friendly, with no major decisions or plans made, but a notable moment is the discovery of shared interests and the suggestion to talk about books more sometime. The users also discuss their favorite authors, including Stephen King and Ken Follett. The conversation is overall lighthearted and focused on getting to know each other.",
+    "key_themes": [
+      "hobbies",
+      "work",
+      "reading",
+      "outdoor activities",
+      "friendship"
+    ],
+    "message_count": 45
+  },
+  {
+    "checkpoint_id": "topic_0008",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 455,
+    "end_msg_idx": 475,
+    "topic_number": 8,
+    "window_number": null,
+    "summary": "The main topic discussed is the users getting to know each other, sharing their interests and hobbies. User 2 shares that they are stuck in a wheelchair, but have learned to live with it and enjoy activities such as reading, writing, and spending time with family. The users bond over their shared love of reading, particularly mystery and romance novels. They do not make any specific plans, but express enthusiasm for their budding friendship. The conversation is friendly and supportive, with User 1 being understanding and empathetic towards User 2's situation.",
+    "key_themes": [
+      "friendship",
+      "hobbies",
+      "disability awareness",
+      "reading",
+      "empathy",
+      "personal connection"
+    ],
+    "message_count": 20
+  },
+  {
+    "checkpoint_id": "topic_0009",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 475,
+    "end_msg_idx": 545,
+    "topic_number": 9,
+    "window_number": null,
+    "summary": "The conversation between User 1 and User 2 covers a wide range of topics, including their shared interests in authors, music, fishing, and food. They discover common ground in their love for Jane Austen, Charles Dickens, rock and blues music, and Italian cuisine. The users also share personal details, such as User 2 being a professional chef and User 1 being in a band. They make plans to cook together and exchange recipes. A notable moment is when they express their enthusiasm for potentially becoming friends.",
+    "key_themes": [
+      "friendship",
+      "shared interests",
+      "hobbies",
+      "food",
+      "music",
+      "personal connections"
+    ],
+    "message_count": 70
+  },
+  {
+    "checkpoint_id": "topic_0010",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 545,
+    "end_msg_idx": 675,
+    "topic_number": 10,
+    "window_number": null,
+    "summary": "The conversation segment covers various topics, including work, hobbies, and personal interests, with users discussing their jobs, such as being a park ranger, software engineer, and blog writer. Key information shared includes users' favorite aspects of their jobs and hobbies, such as interacting with people and learning about new species. The conversation is casual and friendly, with users exchanging pleasantries and showing interest in each other's lives. Notable moments include users sharing their names and discussing their plans for the day. The conversation is light-hearted and focuses on getting to know each other.",
+    "key_themes": [
+      "work",
+      "hobbies",
+      "personal interests",
+      "friendship",
+      "conversation",
+      "getting to know each other"
+    ],
+    "message_count": 130
+  },
+  {
+    "checkpoint_id": "topic_0011",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 675,
+    "end_msg_idx": 770,
+    "topic_number": 11,
+    "window_number": null,
+    "summary": "The conversation covers various topics, including a new couch, rap music, 3D modeling, food preferences, acting aspirations, reading, and new jobs. User 1 shares their interests and hobbies, such as making 3D models and running, while User 2 discusses their passion for acting and working at a coffee shop. The conversation is casual and friendly, with both users sharing their excitement and enthusiasm for their respective pursuits. Key information shared includes User 1's new couch and User 2's acceptance into a rap battle. Notable moments include User 1 considering pursuing an acting career and User 2 starting a new job as a teacher.",
+    "key_themes": [
+      "friendship",
+      "hobbies",
+      "career aspirations",
+      "food",
+      "entertainment",
+      "personal growth"
+    ],
+    "message_count": 95
+  },
+  {
+    "checkpoint_id": "topic_0012",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 770,
+    "end_msg_idx": 815,
+    "topic_number": 12,
+    "window_number": null,
+    "summary": "The conversation between User 1 and User 2 covers various topics, including their hobbies, interests, and careers. They discuss their love for reading, music, and trying new foods, and share their favorite genres and activities. User 1 is a med student considering residency options, while User 2 is a police officer who enjoys playing the guitar and collecting seashells. They exchange recommendations and show interest in each other's hobbies. The conversation is casual and friendly, with no major decisions or plans made.",
+    "key_themes": [
+      "hobbies",
+      "careers",
+      "music",
+      "reading",
+      "food",
+      "travel"
+    ],
+    "message_count": 45
+  },
+  {
+    "checkpoint_id": "topic_0013",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 815,
+    "end_msg_idx": 840,
+    "topic_number": 13,
+    "window_number": null,
+    "summary": "The main topics discussed in this conversation segment include comic cons, music, particularly punk rock and Nirvana, and personal experiences, such as teaching and hobbies. Key information shared includes User 1's attendance at comic cons in Chicago and New York City, and User 2's love for meeting creators and artists at comic cons. The conversation also touches on User 2's experience as a teacher and their decision to quit due to health reasons. Notable moments include the exchange of interests and hobbies, such as skateparks and dogs. The conversation is casual and friendly, with users finding common ground and sharing personal experiences.",
+    "key_themes": [
+      "music",
+      "comic cons",
+      "personal experiences",
+      "hobbies",
+      "health and wellness",
+      "education"
+    ],
+    "message_count": 25
+  },
+  {
+    "checkpoint_id": "topic_0014",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 840,
+    "end_msg_idx": 870,
+    "topic_number": 14,
+    "window_number": null,
+    "summary": "The main topics discussed in this conversation segment include the users' personal interests, hobbies, and family relationships. Key information shared includes User 1 being a food blogger, User 2's love for reading romance novels, and both users being only children who value their relationships with their parents. The conversation is casual and friendly, with no notable decisions or plans made. The users find common ground in their shared interests and family dynamics. The conversation is a pleasant exchange of information and experiences.",
+    "key_themes": [
+      "personal interests",
+      "hobbies",
+      "family relationships",
+      "friendship",
+      "shared experiences",
+      "casual conversation"
+    ],
+    "message_count": 30
+  },
+  {
+    "checkpoint_id": "topic_0015",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 870,
+    "end_msg_idx": 930,
+    "topic_number": 15,
+    "window_number": null,
+    "summary": "The conversation between User 1 and User 2 covers a wide range of topics, including their personal interests, hobbies, and daily lives. They share information about their jobs, families, and pets, and discuss their passions for cooking, reading, and music. User 2 mentions a past mistake of starting a forest fire and expresses interest in learning new skills and pursuing future goals. The conversation is friendly and supportive, with both users showing appreciation for each other's company and sharing words of encouragement. They also discuss their beliefs and values, including spirituality and the importance of having a sense of purpose.",
+    "key_themes": [
+      "friendship",
+      "personal growth",
+      "hobbies",
+      "family",
+      "spirituality"
+    ],
+    "message_count": 60
+  },
+  {
+    "checkpoint_id": "topic_0016",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 930,
+    "end_msg_idx": 1030,
+    "topic_number": 16,
+    "window_number": null,
+    "summary": "The main topics discussed in this conversation segment include the users' personal lives, hobbies, and interests, such as music, hiking, and reading. Key information shared includes User 2's broken leg, their lifestyle blog, and their favorite fantasy novel series, the Wheel of Time. The users also discovered shared interests, such as playing music and reading, and made plans to potentially play music together. Notable moments include the users exchanging favorite colors, bands, and books, and finding common ground in their tastes. The conversation is overall friendly and casual, with the users getting to know each other.",
+    "key_themes": [
+      "personal interests",
+      "hobbies",
+      "music",
+      "reading",
+      "friendship"
+    ],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "topic_0017",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 1030,
+    "end_msg_idx": 1050,
+    "topic_number": 17,
+    "window_number": null,
+    "summary": "The main topic discussed is the users' personal lives and interests, with key information shared about their jobs, relationships, and hobbies. User 1 is a 30-year-old female with a wife who is deaf, while User 2 is a student working at a food pantry and missing their deceased dog, Buddy. They bond over their shared interest in going for walks and discuss its benefits for relaxation and exercise. The conversation is a casual and friendly exchange with no notable decisions or plans made. The users part ways after exchanging pleasantries and well-wishes.",
+    "key_themes": [
+      "friendship",
+      "personal growth",
+      "hobbies",
+      "relationships",
+      "loss and grief",
+      "self-care"
+    ],
+    "message_count": 20
+  },
+  {
+    "checkpoint_id": "topic_0018",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 1050,
+    "end_msg_idx": 1105,
+    "topic_number": 18,
+    "window_number": null,
+    "summary": "The conversation between User 1 and User 2 covers various topics, including their daily routines, hobbies, and interests, such as walking in the canyon, playing basketball, and watching sports. They also discuss their plans and aspirations, including User 2's upcoming college experience and potential majors, as well as their shared love for nature and animals. Key information shared includes User 1's job as a wedding planner and User 2's desire to become a veterinarian. The conversation is casual and friendly, with both users finding common ground and shared interests. Notable moments include their discussions about their personal lives and goals.",
+    "key_themes": [
+      "friendship",
+      "hobbies",
+      "nature",
+      "personal growth",
+      "education",
+      "career aspirations"
+    ],
+    "message_count": 55
+  },
+  {
+    "checkpoint_id": "topic_0019",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 1105,
+    "end_msg_idx": 1165,
+    "topic_number": 19,
+    "window_number": null,
+    "summary": "The main topics discussed in this conversation segment include the users' personal interests, hobbies, and careers, with key information shared about their jobs, favorite songs, and activities they enjoy in their free time. The users found common ground in their love of singing, spending time with family and friends, and staying active. They also shared their aspirations and dreams, with one user planning to pursue a career in the culinary arts and the other working in a doctor's office. No major decisions or plans were made, but the users expressed enthusiasm for trying new things, such as cosplay. The conversation was overall lighthearted and friendly.",
+    "key_themes": [
+      "personal interests",
+      "hobbies",
+      "careers",
+      "friendship",
+      "self-expression"
+    ],
+    "message_count": 60
+  },
+  {
+    "checkpoint_id": "topic_0020",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 1165,
+    "end_msg_idx": 1200,
+    "topic_number": 20,
+    "window_number": null,
+    "summary": "The main topic discussed in this conversation segment is the exchange of information about the users' professions, hobbies, and personal lives. User 1 is a general practitioner, while User 2 is a football player for the Philadelphia Eagles. They shared their favorite aspects of their jobs, hobbies, and personal relationships, and expressed mutual appreciation for each other's honesty and straightforwardness. The conversation is casual and friendly, with no notable decisions or plans made. The users found common ground in their interests, such as football and family.",
+    "key_themes": [
+      "profession",
+      "hobbies",
+      "personal relationships",
+      "mutual appreciation",
+      "friendship",
+      "shared interests"
+    ],
+    "message_count": 35
+  },
+  {
+    "checkpoint_id": "topic_0021",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 1200,
+    "end_msg_idx": 1235,
+    "topic_number": 21,
+    "window_number": null,
+    "summary": "The main topic discussed is the users' hobbies and interests, with User 1 and User 2 sharing their favorite activities, such as reading, playing guitar, and spending time outdoors. Key information shared includes User 2's recommendation of the book \"Pillars of the Earth\" by Ken Follett and their invitation for User 1 to visit their farm. A notable moment is the plan for User 1 to visit User 2's farm and see their animals. The users also discuss their love of music and User 2's rose garden. The conversation is friendly and casual, with the users finding common interests and making plans to spend time together.",
+    "key_themes": [
+      "hobbies",
+      "friendship",
+      "outdoor activities",
+      "music",
+      "reading"
+    ],
+    "message_count": 35
+  },
+  {
+    "checkpoint_id": "topic_0022",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 1235,
+    "end_msg_idx": 1260,
+    "topic_number": 22,
+    "window_number": null,
+    "summary": "The main topic discussed is the users' shared interests and hobbies, including their love for roses, outdoor activities, and cooking. They exchange information about their favorite activities, such as hiking, fishing, and making homemade pasta. The conversation is casual and friendly, with no specific decisions or plans made, but rather a mutual appreciation for each other's interests. The users find common ground in their love for dogs and cooking, particularly pasta dishes. They also discuss the benefits of outdoor activities, such as relaxation and bonding with pets.",
+    "key_themes": [
+      "outdoor activities",
+      "cooking",
+      "hobbies",
+      "pets",
+      "relaxation"
+    ],
+    "message_count": 25
+  },
+  {
+    "checkpoint_id": "topic_0023",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 1260,
+    "end_msg_idx": 1310,
+    "topic_number": 23,
+    "window_number": null,
+    "summary": "The main topic of discussion is getting to know each other, with users sharing their interests, hobbies, and plans. Key information shared includes their love for racquetball, reading, cooking, and music, as well as their family relationships and career aspirations. They also make plans to work out together and discuss their favorite music bands and artists. A notable moment is when they discover their shared interest in indie music and Phoebe Bridgers. They exchange enthusiasm and recommendations for concerts and workouts.",
+    "key_themes": [
+      "friendship",
+      "hobbies",
+      "music",
+      "family",
+      "fitness"
+    ],
+    "message_count": 50
+  },
+  {
+    "checkpoint_id": "topic_0024",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 1310,
+    "end_msg_idx": 1350,
+    "topic_number": 24,
+    "window_number": null,
+    "summary": "The main topics discussed in this conversation segment are hobbies and interests, with users sharing their favorite activities such as walking, listening to music, gardening, and cooking. Key information shared includes User 1's love for rock and pop music, and their favorite bands, as well as User 2's interest in gardening and native plants. The conversation also touches on User 2's blindness and how it affects their ability to participate in certain activities. A notable moment is the exchange about cooking, where both users express interest in sharing and trying each other's cooking. The conversation is overall friendly and casual, with users finding common ground and shared interests.",
+    "key_themes": [
+      "hobbies",
+      "music",
+      "gardening",
+      "cooking",
+      "disability",
+      "shared interests"
+    ],
+    "message_count": 40
+  },
+  {
+    "checkpoint_id": "topic_0025",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 1350,
+    "end_msg_idx": 1405,
+    "topic_number": 25,
+    "window_number": null,
+    "summary": "The main topics discussed in this conversation segment include the users' personal lives, interests, and hobbies, with key information shared about their work, lifestyles, and favorite activities. User 1 is in the military and enjoys classical music, while User 2 is a stay-at-home mom with an Etsy shop and a passion for knitting. The users discovered they have many common interests, including a love for history, music, and movies, and they expressed a desire to meet up and potentially become friends. A notable moment was when they discussed their favorite historical periods and movies, finding common ground in their interests. They also shared their favorite bands and movies, with User 1 recommending the band Radiohead to User 2.",
+    "key_themes": [
+      "personal interests",
+      "hobbies",
+      "lifestyle",
+      "friendship",
+      "common ground"
+    ],
+    "message_count": 55
+  },
+  {
+    "checkpoint_id": "topic_0026",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 1405,
+    "end_msg_idx": 1425,
+    "topic_number": 26,
+    "window_number": null,
+    "summary": "The main topics discussed in this conversation segment are the users' personal interests and hobbies, including skiing, snowboarding, music, and woodworking. Key information shared includes User 1's recent trip to the mountains, their favorite ski resort (Vail), and their experience with woodworking. The users also exchange information about their favorite band (The Avett Brothers) and share their enthusiasm for building things. A notable moment is when User 1 shares their experience building a coffee table, inspiring User 2 to try it sometime. The conversation is casual and friendly, with the users showing interest in each other's hobbies and experiences.",
+    "key_themes": [
+      "hobbies",
+      "travel",
+      "music",
+      "woodworking",
+      "personal interests"
+    ],
+    "message_count": 20
+  },
+  {
+    "checkpoint_id": "topic_0027",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 1425,
+    "end_msg_idx": 1455,
+    "topic_number": 27,
+    "window_number": null,
+    "summary": "The main topics discussed in this conversation segment include volunteering, hobbies, and personal interests. User 1 and User 2 shared their experiences with volunteering, with User 2 having volunteered at a local soup kitchen, homeless shelter, and tutoring center, and User 1 having helped out at a local animal shelter. They also discussed their favorite activities, such as fishing, playing the piano, and eating at a local Thai restaurant. The conversation was friendly and casual, with no major decisions or plans made.",
+    "key_themes": [
+      "volunteering",
+      "hobbies",
+      "personal interests",
+      "community service",
+      "food",
+      "animals"
+    ],
+    "message_count": 30
+  },
+  {
+    "checkpoint_id": "topic_0028",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 1455,
+    "end_msg_idx": 1630,
+    "topic_number": 28,
+    "window_number": null,
+    "summary": "The conversation between User 1 and User 2 covers various topics, including their personal lives, interests, and careers, with discussions about teaching, hiking, exercising, and hobbies. Key information shared includes User 1's job as a kindergarten teacher and User 2's project with their girlfriend, as well as their shared interest in healthy living and spending time with family. The conversation is casual and friendly, with no major decisions or plans made, but rather a exchange of ideas and getting to know each other. Notable moments include User 1's enthusiasm for duck hunting and User 2's passion for singing in the church choir. The conversation is overall light-hearted and focused on building a connection.",
+    "key_themes": [
+      "personal interests",
+      "careers and education",
+      "health and wellness",
+      "hobbies",
+      "relationships and family"
+    ],
+    "message_count": 175
+  },
+  {
+    "checkpoint_id": "topic_0029",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 1630,
+    "end_msg_idx": 1690,
+    "topic_number": 29,
+    "window_number": null,
+    "summary": "The conversation between User 1 and User 2 covers various topics, including their interests, hobbies, and daily lives. They share information about their jobs, pets, and favorite activities, such as playing football, doing art projects, and practicing yoga. They also discuss their living situations and commutes, with User 1 expressing a desire to find a new place to live. The conversation is casual and friendly, with the users finding common ground and suggesting potential future activities together. Notable moments include their discussions of potential art projects and yoga classes.",
+    "key_themes": [
+      "hobbies",
+      "daily life",
+      "relationships",
+      "career",
+      "pets"
+    ],
+    "message_count": 60
+  },
+  {
+    "checkpoint_id": "topic_0030",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 1690,
+    "end_msg_idx": 1760,
+    "topic_number": 30,
+    "window_number": null,
+    "summary": "The conversation between User 1 and User 2 covers various topics, including their hobbies, interests, and daily lives. They discuss their love for nature, reading, baking, and animal welfare, sharing personal experiences and favorite activities. User 2 mentions being a former nurse and taking care of their mom, while User 1 talks about being a zookeeper and having five kids. They also exchange recommendations and ideas, such as trying new recipes and running as a way to de-stress.",
+    "key_themes": [
+      "hobbies",
+      "daily life",
+      "animal welfare",
+      "family",
+      "personal interests"
+    ],
+    "message_count": 70
+  },
+  {
+    "checkpoint_id": "topic_0031",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 1760,
+    "end_msg_idx": 1790,
+    "topic_number": 31,
+    "window_number": null,
+    "summary": "The conversation between User 1 and User 2 covers various topics, including their shared love of chai tea, plans for the weekend, and hobbies such as fishing, kayaking, and singing. They also discuss their personal lives, including User 1's recent divorce and preparation for Comic Con. A notable moment is their discussion of potentially having a chai tea party together. Key information shared includes their interests and hobbies, as well as their plans for the upcoming weekend. They also exchange greetings and introductions multiple times, restarting the conversation.",
+    "key_themes": [
+      "hobbies",
+      "personal life",
+      "social plans",
+      "interests",
+      "relationships",
+      "introductions"
+    ],
+    "message_count": 30
+  },
+  {
+    "checkpoint_id": "topic_0032",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 1790,
+    "end_msg_idx": 2030,
+    "topic_number": 32,
+    "window_number": null,
+    "summary": "The main topic of discussion is getting to know each other, with User 1 and User 2 sharing information about their jobs, hobbies, and personal lives. They discover common interests such as cooking and working on cars, and also discuss their plans for the day and future activities like kayaking and visiting each other. Key information shared includes User 2's job as a nurse and their project car, a 1971 Ford Mustang Fastback. They also make plans to hang out and engage in activities like paddle boarding. A notable moment is their discussion about User 2's dog and their shared love for golden retrievers.",
+    "key_themes": [
+      "friendship",
+      "hobbies",
+      "personal interests",
+      "job and career",
+      "planning and activities"
+    ],
+    "message_count": 240
+  },
+  {
+    "checkpoint_id": "topic_0033",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 2030,
+    "end_msg_idx": 2070,
+    "topic_number": 33,
+    "window_number": null,
+    "summary": "The main topic discussed in this conversation segment is the users' personal interests and hobbies, including their favorite activities, books, and career goals. Key information shared includes User 1's background as a farmer and teacher, and User 2's work as a legal assistant and pursuit of a master's degree in business administration. The conversation also touches on the users' love of reading and hiking, with User 2 recommending the Appalachian Trail and User 1 suggesting books by Brene Brown and Paulo Coelho. Notable moments include the users' shared enthusiasm for reading and learning, as well as their discussions of their career aspirations. The conversation is overall friendly and informal, with the users exchanging recommendations and sharing their personal experiences.",
+    "key_themes": [
+      "personal interests",
+      "hobbies",
+      "career goals",
+      "reading",
+      "education",
+      "self-improvement"
+    ],
+    "message_count": 40
+  },
+  {
+    "checkpoint_id": "topic_0034",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 2070,
+    "end_msg_idx": 2155,
+    "topic_number": 34,
+    "window_number": null,
+    "summary": "The main topic discussed in this conversation segment is the users' hobbies and interests, including traveling, cooking, reading, and music. User 1 and User 2 share their favorite activities, such as hiking, trying new foods, and planning events. They also discuss their jobs, with User 2 having multiple roles as a chef, student, dog groomer, and researcher at Google. The conversation is casual and friendly, with no major decisions or plans made. Notable moments include User 2's work on self-driving car research and their shared love of Bon Jovi music.",
+    "key_themes": [
+      "hobbies",
+      "interests",
+      "travel",
+      "food",
+      "music",
+      "work",
+      "technology"
+    ],
+    "message_count": 85
+  },
+  {
+    "checkpoint_id": "topic_0035",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 2155,
+    "end_msg_idx": 2285,
+    "topic_number": 35,
+    "window_number": null,
+    "summary": "The main topic discussed in this conversation segment is getting to know each other, with users sharing their interests, hobbies, and personal experiences. Key information shared includes User 1 being a YouTuber and User 2 being a vet student, as well as their shared love for animals, cooking, and fantasy novels. A notable moment is their discussion about dragons, where they both express their admiration for these mythical creatures. They also touch on their personal lives, including User 2's efforts to manage their diabetes and User 1's enjoyment of cosplay and reading. Overall, the conversation is casual and friendly, with users finding common ground and shared interests.",
+    "key_themes": [
+      "friendship",
+      "shared interests",
+      "personal growth",
+      "hobbies",
+      "fantasy"
+    ],
+    "message_count": 130
+  },
+  {
+    "checkpoint_id": "topic_0036",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 2285,
+    "end_msg_idx": 2310,
+    "topic_number": 36,
+    "window_number": null,
+    "summary": "The main topic discussed is the users' shared interest in becoming friends and getting to know each other better. They exchange information about their professions, with User 1 being a farmer and YouTube personality, and User 2 being a trapeze artist. They also discuss their hobbies, such as cooking, and share their experiences, with User 1 having traveled to Asia and Europe. A notable moment is when User 2 encourages User 1 to try trapeze despite their fear of heights. They decide to add each other on Facebook to stay in touch.",
+    "key_themes": [
+      "friendship",
+      "profession",
+      "hobbies",
+      "travel",
+      "personal growth"
+    ],
+    "message_count": 25
+  },
+  {
+    "checkpoint_id": "topic_0037",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 2310,
+    "end_msg_idx": 2350,
+    "topic_number": 37,
+    "window_number": null,
+    "summary": "The main topics discussed in this conversation segment include the users' daily lives, favorite books, and hobbies. User 1 and User 2 shared information about their jobs, with User 1 working as a voice actor on the radio, and User 2 being concerned about their students' learning and growth. They also discussed their favorite books, including \"Ender's Game\" and \"The Alchemist\", and made plans to try out a new cafe. The conversation was friendly and casual, with the users exchanging pleasantries and getting to know each other. A notable moment was when User 2 recommended a small cafe near their work, suggesting that User 1 try their lasagna.",
+    "key_themes": [
+      "daily life",
+      "hobbies",
+      "favorite books",
+      "jobs",
+      "friendships",
+      "personal growth"
+    ],
+    "message_count": 40
+  },
+  {
+    "checkpoint_id": "topic_0038",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 2350,
+    "end_msg_idx": 2385,
+    "topic_number": 38,
+    "window_number": null,
+    "summary": "The main topics discussed in this conversation segment are fitness, books, and podcasts, with User 1 and User 2 sharing their interests and hobbies. User 2 is a personal trainer and enjoys running, while User 1 likes to run, lift weights, and do yoga. They also discuss their love for mystery novels and true crime podcasts, with User 2 recommending \"The Girl on the Train\" and the podcast \"My Favorite Murder\". A notable moment is when User 1 mentions being motivated to work out more after talking to User 2. The conversation is casual and friendly, with both users exchanging recommendations and sharing their passions.",
+    "key_themes": [
+      "fitness",
+      "reading",
+      "podcasts",
+      "hobbies",
+      "motivation",
+      "personal interests"
+    ],
+    "message_count": 35
+  },
+  {
+    "checkpoint_id": "topic_0039",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 2385,
+    "end_msg_idx": 2405,
+    "topic_number": 39,
+    "window_number": null,
+    "summary": "The main topic discussed in this conversation segment is the users' introduction and sharing of their interests, with a focus on their love for reading, writing, and horror movies. They exchange information about their favorite books and movies, finding common ground in their appreciation for horror genres. The users also mention being new to the platform and looking forward to meeting new people and making friends. They share their enthusiasm for connecting with others and exploring the platform's opportunities. A notable moment is the discovery of their shared interest in horror movies, particularly The Conjuring series.",
+    "key_themes": [
+      "introduction",
+      "shared interests",
+      "horror movies",
+      "friendship",
+      "online community"
+    ],
+    "message_count": 20
+  },
+  {
+    "checkpoint_id": "topic_0040",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 2405,
+    "end_msg_idx": 2555,
+    "topic_number": 40,
+    "window_number": null,
+    "summary": "The conversation between User 1 and User 2 covers a wide range of topics, including hobbies, favorite things, and personal experiences. They discuss their interests in wine tours, video games, and K-pop, and share information about their jobs and families. User 1 mentions being a successful entrepreneur and a mom, while User 2 talks about working in a coffee shop and enjoying free cupcakes. The conversation is casual and friendly, with no major decisions or plans made. Notable moments include User 1's recent wine tour and finishing building a house for their family.",
+    "key_themes": [
+      "hobbies",
+      "personal experiences",
+      "family",
+      "work",
+      "interests",
+      "friendship"
+    ],
+    "message_count": 150
+  },
+  {
+    "checkpoint_id": "topic_0041",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 2555,
+    "end_msg_idx": 2575,
+    "topic_number": 41,
+    "window_number": null,
+    "summary": "The conversation starts with User 1 expressing that they will miss someone, and User 2 offers words of comfort. The topic then shifts to their hobbies, with both users discussing their shared interest in playing games, particularly RPGs. They also talk about their current activities, with User 2 mentioning a new design project for a friend's business. The conversation is casual and friendly, with no major decisions or plans made. The users find common ground and share their experiences.",
+    "key_themes": [
+      "grief",
+      "hobbies",
+      "gaming",
+      "design",
+      "friendship"
+    ],
+    "message_count": 20
+  },
+  {
+    "checkpoint_id": "topic_0042",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 2575,
+    "end_msg_idx": 2600,
+    "topic_number": 42,
+    "window_number": null,
+    "summary": "The conversation between User 1 and User 2 covers various topics, including their personal plans, a celebration of User 2's mom's cancer victory, and their hobbies. User 2 shares that their mom is in remission and they are celebrating, and also discusses their love for singing and designing clothes. They mention studying in a prestigious designing school in NY and enjoying Kesha's music. The conversation is casual and friendly, with no major decisions or plans made.",
+    "key_themes": [
+      "celebration",
+      "hobbies",
+      "personal life",
+      "music",
+      "fashion",
+      "health"
+    ],
+    "message_count": 25
+  },
+  {
+    "checkpoint_id": "topic_0043",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 2600,
+    "end_msg_idx": 2625,
+    "topic_number": 43,
+    "window_number": null,
+    "summary": "The main topics discussed in this conversation segment include the users' cars, their jobs, and their hobbies. User 2 shares that they drive a 2015 blue Honda Civic and have accepted a job teaching kindergarten, while User 1 mentions they have a 2017 Honda Accord and work in a hospital. The users also exchange information about their interests, such as baking, playing music, and going on wine tours. They share their personal experiences and show appreciation for each other's talents. A notable moment is User 2's recent job acceptance and their excitement about teaching kindergarten.",
+    "key_themes": [
+      "cars",
+      "jobs",
+      "hobbies",
+      "personal interests",
+      "education",
+      "career"
+    ],
+    "message_count": 25
+  },
+  {
+    "checkpoint_id": "topic_0044",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 2625,
+    "end_msg_idx": 2645,
+    "topic_number": 44,
+    "window_number": null,
+    "summary": "The main topic discussed in this conversation segment is the users' shared interests and hobbies, including music, reading, and cooking. User 2 shares their fondness for bands like Queens of the Stone Age and Tool, as well as their interest in historical fiction and fantasy books. The users also bond over their love of pad thai and cooking, with User 2 mentioning that they enjoy spending time with their son. A notable moment is when User 1 recommends books about the Roman Empire to User 2. The conversation is overall friendly and casual.",
+    "key_themes": [
+      "music",
+      "reading",
+      "cooking",
+      "hobbies",
+      "friendship",
+      "family"
+    ],
+    "message_count": 20
+  },
+  {
+    "checkpoint_id": "topic_0045",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 2645,
+    "end_msg_idx": 2810,
+    "topic_number": 45,
+    "window_number": null,
+    "summary": "The conversation between User 1 and User 2 covers a wide range of topics, including their personal lives, hobbies, and interests. User 2 shares their recent engagement and wedding plans, while User 1 discusses their band, gardening, and cooking. The conversation also touches on their favorite movies, books, and music, as well as their jobs and daily activities. The users share their enthusiasm for various activities and express their happiness for each other's accomplishments. The conversation is casual and friendly, with no major decisions or plans made.",
+    "key_themes": [
+      "personal life",
+      "hobbies",
+      "relationships",
+      "entertainment",
+      "work",
+      "daily activities"
+    ],
+    "message_count": 165
+  },
+  {
+    "checkpoint_id": "topic_0046",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 2810,
+    "end_msg_idx": 2835,
+    "topic_number": 46,
+    "window_number": null,
+    "summary": "The main topic discussed in this conversation segment is the users' personal lives, interests, and hobbies. User 1 and User 2 shared information about their jobs, with User 2 being a high school history teacher, and their favorite activities, such as playing music, reading, and hiking. They also discovered common interests and enjoyed getting to know each other. The conversation was casual and friendly, with no major decisions or plans made. Notable moments included User 2 sharing their experience of spraining their ankle while hiking and User 1 expressing their love for nature.",
+    "key_themes": [
+      "friendship",
+      "hobbies",
+      "work",
+      "education",
+      "outdoor activities",
+      "personal interests"
+    ],
+    "message_count": 25
+  },
+  {
+    "checkpoint_id": "topic_0047",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 2835,
+    "end_msg_idx": 2855,
+    "topic_number": 47,
+    "window_number": null,
+    "summary": "The main topic discussed is outdoor activities and coping with the loss of a close friend. User 1 and User 2 share their favorite outdoor activities, such as hiking, biking, and camping, and User 2 suggests visiting a farmers market as a way to meet new people. User 1 decides to visit the farmers market to cheer themselves up after their best friend moved away. The conversation also touches on the importance of being oneself when trying to make new friends. User 1 feels encouraged to try new things and make new connections.",
+    "key_themes": [
+      "outdoor activities",
+      "friendship",
+      "coping with loss",
+      "self-improvement",
+      "social connections",
+      "personal growth"
+    ],
+    "message_count": 20
+  },
+  {
+    "checkpoint_id": "topic_0048",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 2855,
+    "end_msg_idx": 2955,
+    "topic_number": 48,
+    "window_number": null,
+    "summary": "The conversation between User 1 and User 2 covers a range of topics, including their hobbies, work, and interests, as well as discussions on animal rights activism and plans for the future. User 2 shares their passion for dancing, music, and spending time with their dog, while User 1 discusses their love for welding, rock climbing, and jazz music. They also touch on their jobs, with User 1 working at a candy store and User 2 being a radio DJ. A notable moment is when User 1 expresses interest in learning more about animal rights activism and decides to volunteer with a group.",
+    "key_themes": [
+      "hobbies",
+      "work",
+      "animal rights activism",
+      "music",
+      "personal growth",
+      "friendship"
+    ],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "topic_0049",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 2955,
+    "end_msg_idx": 2975,
+    "topic_number": 49,
+    "window_number": null,
+    "summary": "The main topic of discussion is the users' personal interests and plans, including a potential dance party and their favorite hobbies. User 1 shares that they are trying to manage their blood sugar levels and have been dealing with it for a few years. The users also discuss their shared interest in abstract art and User 1's hobby of riding motorcycles. They make a casual plan for User 2 to possibly try riding a motorcycle in the future. The conversation is overall lighthearted and friendly.",
+    "key_themes": [
+      "health",
+      "hobbies",
+      "art",
+      "social plans",
+      "personal interests"
+    ],
+    "message_count": 20
+  },
+  {
+    "checkpoint_id": "topic_0050",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 2975,
+    "end_msg_idx": 3095,
+    "topic_number": 50,
+    "window_number": null,
+    "summary": "The conversation between User 1 and User 2 covers various topics, including their favorite colors, hobbies, and interests. They share information about their lives, such as User 2's love for writing, building, and making wedding cakes, and User 1's career as a lawyer. They also discuss their plans for the day and make a plan to go fishing and cook dinner together. The conversation is casual and friendly, with both users showing interest in each other's lives. Notable moments include User 2's recent fishing trip and User 1's upcoming exams.",
+    "key_themes": [
+      "friendship",
+      "hobbies",
+      "interests",
+      "career",
+      "planning",
+      "shared activities"
+    ],
+    "message_count": 120
+  },
+  {
+    "checkpoint_id": "topic_0051",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 3095,
+    "end_msg_idx": 3155,
+    "topic_number": 51,
+    "window_number": null,
+    "summary": "The conversation covers a wide range of topics, including music, swimming, comics, education, and pets. Users share their favorite songs, bands, and comic series, and discuss their interests and hobbies. They also touch on their personal lives, including work, school, and relationships, and share their plans and aspirations, such as taking online courses or starting a business. The conversation is casual and friendly, with users showing genuine interest in each other's lives. Key information shared includes users' favorite artists, comic series, and hobbies.",
+    "key_themes": [
+      "music",
+      "hobbies",
+      "education",
+      "pets",
+      "personal growth",
+      "relationships"
+    ],
+    "message_count": 60
+  },
+  {
+    "checkpoint_id": "topic_0052",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 3155,
+    "end_msg_idx": 3200,
+    "topic_number": 52,
+    "window_number": null,
+    "summary": "The main topic discussed in this conversation segment is getting to know each other, with users sharing their jobs, hobbies, and interests. Key information shared includes User 1 being a teacher and User 2 being a nurse, as well as their shared love of music, art, and animals. They also discuss their favorite things, such as the Met art museum and Marvel comic books, and share details about their pets. A notable moment is when User 1 encourages User 2 to consider going back to school to become a teacher. Plans made include User 2 looking into financial aid for college and visiting the Met art museum.",
+    "key_themes": [
+      "friendship",
+      "careers",
+      "hobbies",
+      "animals",
+      "personal interests"
+    ],
+    "message_count": 45
+  },
+  {
+    "checkpoint_id": "topic_0053",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 3200,
+    "end_msg_idx": 3315,
+    "topic_number": 53,
+    "window_number": null,
+    "summary": "The conversation between User 1 and User 2 covers a wide range of topics, including their pets, hobbies, and personal experiences. They share information about their interests, such as geocaching, cheerleading, and baking, and discuss their plans, including traveling to Barbados and test-driving a new car. User 1 also mentions their knee surgery and volunteering at the Red Cross, while User 2 shares their excitement about getting hired at McDonald's and going on a deep sea dive. The conversation is casual and friendly, with both users showing interest in each other's lives. They make plans and share their goals, such as User 1 trying geocaching and User 2 moving to a new place.",
+    "key_themes": [
+      "pets",
+      "hobbies",
+      "personal experiences",
+      "travel",
+      "volunteering",
+      "career",
+      "friendship"
+    ],
+    "message_count": 115
+  },
+  {
+    "checkpoint_id": "topic_0054",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 3315,
+    "end_msg_idx": 3390,
+    "topic_number": 54,
+    "window_number": null,
+    "summary": "The conversation between User 1 and User 2 covers various topics, including their daily lives, hobbies, and interests. They discuss their love for the beach, music, and travel, and share their favorite genres and bands. User 1 also mentions starting a new bakery business, and they both express their enthusiasm for red velvet cake. The conversation is casual and friendly, with both users showing interest in getting to know each other. They exchange information and make plans to potentially share travel pictures and try each other's baked goods.",
+    "key_themes": [
+      "friendship",
+      "hobbies",
+      "travel",
+      "music",
+      "entrepreneurship",
+      "food"
+    ],
+    "message_count": 75
+  },
+  {
+    "checkpoint_id": "topic_0055",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 3390,
+    "end_msg_idx": 3410,
+    "topic_number": 55,
+    "window_number": null,
+    "summary": "The main topic discussed is the users' personal interests and hobbies, including their love for baking, walking, and reading. They share information about their pets, favorite books, and activities they enjoy in their free time. A notable moment is when they discuss their shared interest in historical fiction and thrillers, with User 1 mentioning they are currently reading \"The Nightingale\" by Kristin Hannah. They also make plans to bring cupcakes and cookies to an unspecified event. The conversation is casual and friendly, with the users getting to know each other.",
+    "key_themes": [
+      "friendship",
+      "hobbies",
+      "pets",
+      "reading",
+      "baking"
+    ],
+    "message_count": 20
+  },
+  {
+    "checkpoint_id": "topic_0056",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 3410,
+    "end_msg_idx": 3475,
+    "topic_number": 56,
+    "window_number": null,
+    "summary": "The conversation between User 1 and User 2 covers a wide range of topics, including books, hobbies, job searches, and travel. They share information about their interests, such as playing board games, watching movies, and learning new languages. They also discuss their careers, with both users being recent college graduates looking for jobs in marketing. A notable moment is when they discover they have a lot in common and suggest hanging out sometime. They also exchange tips and recommendations for various activities, such as visiting Comic Con and learning new languages.",
+    "key_themes": [
+      "hobbies",
+      "job search",
+      "travel",
+      "language learning",
+      "shared interests",
+      "career development"
+    ],
+    "message_count": 65
+  },
+  {
+    "checkpoint_id": "topic_0057",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 3475,
+    "end_msg_idx": 3555,
+    "topic_number": 57,
+    "window_number": null,
+    "summary": "The main topics discussed in this conversation segment include favorite cartoons, college life, hobbies, and interests. The users shared information about their favorite TV shows, such as Avatar: The Last Airbender, and their hobbies, including baking, playing video games, and playing musical instruments. They also discussed their college experiences and plans, with one user working on a gaming startup and the other adjusting to college life. The conversation was friendly and casual, with the users finding common interests and making plans to try new things. A notable moment was the suggestion of a baking competition between the two users.",
+    "key_themes": [
+      "friendship",
+      "hobbies",
+      "college life",
+      "shared interests",
+      "personal growth",
+      "entertainment"
+    ],
+    "message_count": 80
+  },
+  {
+    "checkpoint_id": "topic_0058",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 3555,
+    "end_msg_idx": 3605,
+    "topic_number": 58,
+    "window_number": null,
+    "summary": "The main topics discussed in this conversation segment include hobbies, work, and daily life, with users sharing their interests and experiences in areas such as business, computer science, sewing, hiking, and cosplaying. Key information shared includes User 1's work as a marketing manager and User 2's aspirations to become a seamstress, as well as their shared enjoyment of outdoor activities and creative pursuits. The conversation is casual and friendly, with no major decisions or plans made, but rather a exchange of ideas and mutual interests. Notable moments include the discussion of hiking on the Appalachian Trail and the invitation to go for a motorcycle ride. The conversation is characterized by a sense of camaraderie and shared enthusiasm for various activities.",
+    "key_themes": [
+      "hobbies",
+      "work",
+      "daily life",
+      "outdoor activities",
+      "creative pursuits"
+    ],
+    "message_count": 50
+  },
+  {
+    "checkpoint_id": "topic_0059",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 3605,
+    "end_msg_idx": 3665,
+    "topic_number": 59,
+    "window_number": null,
+    "summary": "The conversation between User 1 and User 2 covers various topics, including their jobs, hobbies, and personal lives. User 2 shares that they are a personal trainer, while User 1 mentions volunteering at an animal shelter and working as an engineer building robots. They also discuss their interests in music, with both users sharing their favorite bands and genres. The conversation is casual and friendly, with no major decisions or plans made. Notable moments include User 2 sharing about their dog and daughters, and User 1 discussing their hobbies of drawing comics and working out.",
+    "key_themes": [
+      "personal lives",
+      "careers",
+      "hobbies",
+      "music",
+      "family",
+      "friendship"
+    ],
+    "message_count": 60
+  },
+  {
+    "checkpoint_id": "topic_0060",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 3665,
+    "end_msg_idx": 3690,
+    "topic_number": 60,
+    "window_number": null,
+    "summary": "The main topic discussed is the users' shared interests and hobbies, including reading and cooking. They exchange information about their favorite activities, with User 1 enjoying simple meals and User 2 preferring complex ones. They also discuss their reading habits, with User 2 currently reading \"The Great Gatsby\". A notable moment is their plan to meet for coffee, with User 2 offering to send their number to User 1. They also share their intention to cut back on social media use.",
+    "key_themes": [
+      "reading",
+      "cooking",
+      "social media",
+      "hobbies",
+      "plans",
+      "shared interests"
+    ],
+    "message_count": 25
+  },
+  {
+    "checkpoint_id": "topic_0061",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 3690,
+    "end_msg_idx": 3740,
+    "topic_number": 61,
+    "window_number": null,
+    "summary": "The conversation between User 1 and User 2 covers a wide range of topics, including their personal interests, hobbies, and backgrounds. They share information about their favorite activities, such as gardening, horse riding, and music, as well as their preferences for music and clothing. User 2 also discusses their plans to move to the USA and their experiences with losing a pet. The conversation is casual and friendly, with both users showing interest in getting to know each other. Key information shared includes User 2's move to the USA, their hobbies, and their recent loss of a pet.",
+    "key_themes": [
+      "personal interests",
+      "hobbies",
+      "cultural background",
+      "life changes",
+      "pet loss",
+      "friendship"
+    ],
+    "message_count": 50
+  },
+  {
+    "checkpoint_id": "topic_0062",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 3740,
+    "end_msg_idx": 3825,
+    "topic_number": 62,
+    "window_number": null,
+    "summary": "The main topics discussed in this conversation segment include the users' personal goals, favorite TV shows, and hobbies. User 2 shares their goal of becoming a pilot, while User 1 discusses their favorite TV show \"The Americans\" and tries to convince User 2 to watch it. The users also bond over their shared interests in TV shows, music, and gaming, and discuss their personal struggles and experiences. They make plans to watch new seasons of their favorite shows and share their enthusiasm for various activities. The conversation is notable for its friendly and supportive tone.",
+    "key_themes": [
+      "friendship",
+      "shared interests",
+      "personal goals",
+      "hobbies",
+      "emotional support",
+      "pop culture"
+    ],
+    "message_count": 85
+  },
+  {
+    "checkpoint_id": "topic_0063",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 3825,
+    "end_msg_idx": 3845,
+    "topic_number": 63,
+    "window_number": null,
+    "summary": "The main topic discussed is the users' plan to get together and do something active, with User 2 being free on the weekend. They also shared information about User 2's dog, Alfred, a 100-pound rottweiler, and their positive experiences with him. The users expressed enthusiasm for their planned activity and affection for dogs, particularly big breeds like rottweilers. A notable moment is the users' agreement to send a message to figure out what activity to do. The conversation also highlights the strong bond between User 2 and their dog.",
+    "key_themes": [
+      "friendship",
+      "dogs",
+      "plans",
+      "outdoor activities",
+      "pets",
+      "companionship"
+    ],
+    "message_count": 20
+  },
+  {
+    "checkpoint_id": "topic_0064",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 3845,
+    "end_msg_idx": 3935,
+    "topic_number": 64,
+    "window_number": null,
+    "summary": "The conversation between User 1 and User 2 covers various topics, including their professions, hobbies, and interests. User 1 is a software engineer, while User 2 works on web applications and is also a writer. They share information about their favorite activities, such as reading, writing, and playing baseball, and discuss their pets. The conversation is casual and friendly, with no notable decisions or plans made. The users find common ground in their interests and share recommendations, such as reading the Wheel of Time series.",
+    "key_themes": [
+      "profession",
+      "hobbies",
+      "interests",
+      "pets",
+      "friendship",
+      "shared experiences"
+    ],
+    "message_count": 90
+  },
+  {
+    "checkpoint_id": "topic_0065",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 3935,
+    "end_msg_idx": 4015,
+    "topic_number": 65,
+    "window_number": null,
+    "summary": "The conversation between User 1 and User 2 covers a wide range of topics, including their jobs, hobbies, and interests. User 2 shares that they are a nurse, while User 1 works as a copywriter and also teaches dance classes. They discuss their favorite music, with User 2 enjoying The Killers, Coldplay, and Mumford & Sons, and User 1 liking hip hop and R&B. They also exchange ideas about cooking and outdoor activities, with plans to potentially cook together. The conversation is casual and friendly, with both users showing enthusiasm for each other's interests.",
+    "key_themes": [
+      "work",
+      "hobbies",
+      "music",
+      "cooking",
+      "outdoor activities"
+    ],
+    "message_count": 80
+  },
+  {
+    "checkpoint_id": "topic_0066",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 4015,
+    "end_msg_idx": 4120,
+    "topic_number": 66,
+    "window_number": null,
+    "summary": "The conversation between User 1 and User 2 covers various topics, including their hobbies, work, and interests, such as traveling, writing, painting, and classic cars. They share information about their pets, jobs, and creative pursuits, and express admiration for each other's talents. The conversation is casual and friendly, with no major decisions or plans made. Notable moments include discussions about writing novels, drawing comics, and painting portraits. The users show appreciation for each other's work and interests.",
+    "key_themes": [
+      "hobbies",
+      "creative pursuits",
+      "work",
+      "pets",
+      "friendship"
+    ],
+    "message_count": 105
+  },
+  {
+    "checkpoint_id": "topic_0067",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 4120,
+    "end_msg_idx": 4160,
+    "topic_number": 67,
+    "window_number": null,
+    "summary": "The conversation segment covers various topics, including hobbies, interests, and personal aspirations. Users discuss their favorite activities, such as collecting stamps, driving, and playing games, and share their dreams and fears about pursuing careers in fields like photography and acting. Key information shared includes User 2's possession of a rare stamp from the 1800s and their interest in exploring the world. The conversation also touches on the importance of encouragement and support in pursuing one's passions. Users also discuss their pets, including pugs named Max and Corky.",
+    "key_themes": [
+      "hobbies",
+      "personal aspirations",
+      "career goals",
+      "pets",
+      "encouragement",
+      "self-discovery"
+    ],
+    "message_count": 40
+  },
+  {
+    "checkpoint_id": "topic_0068",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 4160,
+    "end_msg_idx": 4210,
+    "topic_number": 68,
+    "window_number": null,
+    "summary": "The conversation between User 1 and User 2 covers a range of topics, including their personal interests, careers, and hobbies. User 1 shares their experiences as a former marine, a car salesman, and a singer, while User 2 discusses their art school endeavors. They also exchange information about their daily lives, goals, and aspirations, including User 1's desire to spend more time with their kids and User 2's interest in learning game development to help animals. The conversation leads to a plan for User 1 to teach User 2 about gardening and potentially collaborate on game development. A notable moment is the discovery of their shared interest in creative pursuits.",
+    "key_themes": [
+      "personal growth",
+      "career development",
+      "hobbies",
+      "creative pursuits",
+      "friendship",
+      "goal-setting"
+    ],
+    "message_count": 50
+  },
+  {
+    "checkpoint_id": "topic_0069",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 4210,
+    "end_msg_idx": 4295,
+    "topic_number": 69,
+    "window_number": null,
+    "summary": "The conversation between User 1 and User 2 covers a wide range of topics, including their shared interests in animals, martial arts, and reading. They discuss their hobbies, work, and family life, sharing personal experiences and anecdotes. User 1 mentions wanting to try creating comics and getting back into karate, while User 2 shares their passion for exercising, reading, and spending time with family. The conversation is casual and friendly, with both users finding common ground and shared interests. They also discuss their plans and goals, such as visiting new places and pursuing creative endeavors.",
+    "key_themes": [
+      "friendship",
+      "shared interests",
+      "personal growth",
+      "hobbies",
+      "family",
+      "creativity"
+    ],
+    "message_count": 85
+  },
+  {
+    "checkpoint_id": "topic_0070",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 4295,
+    "end_msg_idx": 4390,
+    "topic_number": 70,
+    "window_number": null,
+    "summary": "The main topic discussed in this conversation segment is getting to know each other, with users sharing their interests, hobbies, and professions. Key information shared includes User 1 being a software engineer and a tour guide, and User 2 being a teacher and a wedding planner. The users also discuss their love for walks, football, reading, writing, and playing the violin, with no notable decisions or plans made. The conversation is casual and friendly, with users showing genuine interest in each other's lives. The users also share their experiences and passions, creating a sense of connection and camaraderie.",
+    "key_themes": [
+      "friendship",
+      "hobbies",
+      "professions",
+      "personal interests",
+      "shared experiences"
+    ],
+    "message_count": 95
+  },
+  {
+    "checkpoint_id": "topic_0071",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 4390,
+    "end_msg_idx": 4460,
+    "topic_number": 71,
+    "window_number": null,
+    "summary": "The main topics discussed in this conversation segment include the users' personal interests, hobbies, and jobs, with key information shared about their favorite bands, family, and work experiences. The users also discussed their plans and aspirations, such as going fishing, camping, and playing music. Notable moments include User 1's plan to treat their mom to her favorite fast food to celebrate her recovery from cancer and User 1's involvement in a rock band. The conversation is casual and friendly, with the users showing interest in each other's lives. The users also shared their favorite activities, including golfing, listening to country music, and going to farmers markets.",
+    "key_themes": [
+      "music",
+      "family",
+      "hobbies",
+      "work",
+      "personal interests",
+      "relationships",
+      "health",
+      "celebrations",
+      "outdoor activities"
+    ],
+    "message_count": 70
+  },
+  {
+    "checkpoint_id": "topic_0072",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 4460,
+    "end_msg_idx": 4505,
+    "topic_number": 72,
+    "window_number": null,
+    "summary": "The conversation between User 1 and User 2 covers various topics, including their shared interest in music, a musical they both enjoy, and plans for a friend date to go skating. They also discuss their hobbies, such as playing guitar and piano, and their favorite artists, including Kesha. A decision is made to meet at a roller rink at 7:00, and they exchange information about their interests and ages. Key information shared includes User 2's age and User 1's experience playing drums at a beachside bar. The conversation is casual and friendly, with both users showing enthusiasm for music and spending time together.",
+    "key_themes": [
+      "music",
+      "friendship",
+      "hobbies",
+      "planning",
+      "shared interests"
+    ],
+    "message_count": 45
+  },
+  {
+    "checkpoint_id": "topic_0073",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 4505,
+    "end_msg_idx": 4600,
+    "topic_number": 73,
+    "window_number": null,
+    "summary": "The conversation between User 1 and User 2 covers various topics, including their interests, hobbies, and personal experiences. They discuss their love for outdoor activities, baking, reading, and cooking, and share their favorite things to do in their free time. They also make plans to meet up and cook a meal together, and User 1 shares information about their writing career and current projects. The conversation is friendly and casual, with both users showing appreciation for each other's company and interests. They also discuss their personal lives, including User 1's visit to the Amazon rainforest and User 2's recent move to a new city.",
+    "key_themes": [
+      "friendship",
+      "hobbies",
+      "personal experiences",
+      "food",
+      "travel"
+    ],
+    "message_count": 95
+  },
+  {
+    "checkpoint_id": "topic_0074",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 4600,
+    "end_msg_idx": 4640,
+    "topic_number": 74,
+    "window_number": null,
+    "summary": "The main topic discussed is the users' personal interests and daily lives, including their hobbies, work, and home searches. User 2 is looking for a new house with a large closet for sewing supplies, and User 1 is a stay-at-home mom looking for a job. They share their favorite activities, such as sewing, yoga, and spending time with family, and exchange supportive messages. A notable moment is their discussion about sewing and yoga, where they find common interests. They also discuss their plans, such as User 2's house search and User 1's job search.",
+    "key_themes": [
+      "hobbies",
+      "personal interests",
+      "home search",
+      "career search",
+      "friendship",
+      "daily life"
+    ],
+    "message_count": 40
+  },
+  {
+    "checkpoint_id": "topic_0075",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 4640,
+    "end_msg_idx": 4660,
+    "topic_number": 75,
+    "window_number": null,
+    "summary": "The main topic discussed is the users' conversation about food, specifically pickled herring, and their shared interest in travel. User 1 mentions having a travel blog and shares their experiences, while User 2 expresses their desire to travel more, particularly to Europe and Asia. The conversation is casual and informative, with the users exchanging thoughts and ideas about travel and culture. No specific decisions or plans are made, but the users encourage each other to pursue their travel goals. The conversation is friendly and engaging, with the users showing genuine interest in each other's interests.",
+    "key_themes": [
+      "food",
+      "travel",
+      "culture",
+      "blogging",
+      "conversation",
+      "exploration"
+    ],
+    "message_count": 20
+  },
+  {
+    "checkpoint_id": "topic_0076",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 4660,
+    "end_msg_idx": 4710,
+    "topic_number": 76,
+    "window_number": null,
+    "summary": "The main topics discussed in this conversation segment include the users' hobbies, work, and interests, with a focus on music, teaching, and movies. Key information shared includes User 1 being a teacher and User 2 working at their family-owned restaurant and playing piano. The users also discussed their favorite music genres, movies, and concerts, and made plans to play music together. Notable moments include the users exchanging numbers to schedule a time to play music together and discussing their excitement for an upcoming Twenty One Pilots concert.",
+    "key_themes": [
+      "music",
+      "teaching",
+      "movies",
+      "hobbies",
+      "concerts",
+      "friendship"
+    ],
+    "message_count": 50
+  },
+  {
+    "checkpoint_id": "topic_0077",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 4710,
+    "end_msg_idx": 4730,
+    "topic_number": 77,
+    "window_number": null,
+    "summary": "The main topic discussed is the users' personal interests and plans, including an upcoming concert featuring Twenty One Pilots. Key information shared includes User 1's major in Computer Science and minor in Music, as well as User 2's background as a police officer. The users also discussed their hobbies and decided to hang out sometime, with User 2 being free the following weekend. They found common ground in their enjoyment of similar activities, such as listening to music and playing video games. A notable moment is their plan to meet up, potentially marking the start of a new friendship.",
+    "key_themes": [
+      "music",
+      "education",
+      "career",
+      "hobbies",
+      "friendship",
+      "planning"
+    ],
+    "message_count": 20
+  },
+  {
+    "checkpoint_id": "topic_0078",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 4730,
+    "end_msg_idx": 4830,
+    "topic_number": 78,
+    "window_number": null,
+    "summary": "Conversation segment 4730\u20134830.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "topic_0079",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 4830,
+    "end_msg_idx": 4870,
+    "topic_number": 79,
+    "window_number": null,
+    "summary": "Conversation segment 4830\u20134870.",
+    "key_themes": [],
+    "message_count": 40
+  },
+  {
+    "checkpoint_id": "topic_0080",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 4870,
+    "end_msg_idx": 4915,
+    "topic_number": 80,
+    "window_number": null,
+    "summary": "Conversation segment 4870\u20134915.",
+    "key_themes": [],
+    "message_count": 45
+  },
+  {
+    "checkpoint_id": "topic_0081",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 4915,
+    "end_msg_idx": 4935,
+    "topic_number": 81,
+    "window_number": null,
+    "summary": "Conversation segment 4915\u20134935.",
+    "key_themes": [],
+    "message_count": 20
+  },
+  {
+    "checkpoint_id": "topic_0082",
+    "checkpoint_type": "topic",
+    "start_msg_idx": 4935,
+    "end_msg_idx": 5000,
+    "topic_number": 82,
+    "window_number": null,
+    "summary": "Conversation segment 4935\u20135000.",
+    "key_themes": [],
+    "message_count": 65
+  },
+  {
+    "checkpoint_id": "msg_0001",
+    "checkpoint_type": "message",
+    "start_msg_idx": 0,
+    "end_msg_idx": 100,
+    "topic_number": null,
+    "window_number": 1,
+    "summary": "Conversation segment 0\u2013100.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0002",
+    "checkpoint_type": "message",
+    "start_msg_idx": 100,
+    "end_msg_idx": 200,
+    "topic_number": null,
+    "window_number": 2,
+    "summary": "Conversation segment 100\u2013200.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0003",
+    "checkpoint_type": "message",
+    "start_msg_idx": 200,
+    "end_msg_idx": 300,
+    "topic_number": null,
+    "window_number": 3,
+    "summary": "Conversation segment 200\u2013300.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0004",
+    "checkpoint_type": "message",
+    "start_msg_idx": 300,
+    "end_msg_idx": 400,
+    "topic_number": null,
+    "window_number": 4,
+    "summary": "Conversation segment 300\u2013400.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0005",
+    "checkpoint_type": "message",
+    "start_msg_idx": 400,
+    "end_msg_idx": 500,
+    "topic_number": null,
+    "window_number": 5,
+    "summary": "Conversation segment 400\u2013500.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0006",
+    "checkpoint_type": "message",
+    "start_msg_idx": 500,
+    "end_msg_idx": 600,
+    "topic_number": null,
+    "window_number": 6,
+    "summary": "Conversation segment 500\u2013600.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0007",
+    "checkpoint_type": "message",
+    "start_msg_idx": 600,
+    "end_msg_idx": 700,
+    "topic_number": null,
+    "window_number": 7,
+    "summary": "Conversation segment 600\u2013700.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0008",
+    "checkpoint_type": "message",
+    "start_msg_idx": 700,
+    "end_msg_idx": 800,
+    "topic_number": null,
+    "window_number": 8,
+    "summary": "Conversation segment 700\u2013800.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0009",
+    "checkpoint_type": "message",
+    "start_msg_idx": 800,
+    "end_msg_idx": 900,
+    "topic_number": null,
+    "window_number": 9,
+    "summary": "Conversation segment 800\u2013900.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0010",
+    "checkpoint_type": "message",
+    "start_msg_idx": 900,
+    "end_msg_idx": 1000,
+    "topic_number": null,
+    "window_number": 10,
+    "summary": "Conversation segment 900\u20131000.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0011",
+    "checkpoint_type": "message",
+    "start_msg_idx": 1000,
+    "end_msg_idx": 1100,
+    "topic_number": null,
+    "window_number": 11,
+    "summary": "Conversation segment 1000\u20131100.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0012",
+    "checkpoint_type": "message",
+    "start_msg_idx": 1100,
+    "end_msg_idx": 1200,
+    "topic_number": null,
+    "window_number": 12,
+    "summary": "Conversation segment 1100\u20131200.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0013",
+    "checkpoint_type": "message",
+    "start_msg_idx": 1200,
+    "end_msg_idx": 1300,
+    "topic_number": null,
+    "window_number": 13,
+    "summary": "Conversation segment 1200\u20131300.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0014",
+    "checkpoint_type": "message",
+    "start_msg_idx": 1300,
+    "end_msg_idx": 1400,
+    "topic_number": null,
+    "window_number": 14,
+    "summary": "Conversation segment 1300\u20131400.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0015",
+    "checkpoint_type": "message",
+    "start_msg_idx": 1400,
+    "end_msg_idx": 1500,
+    "topic_number": null,
+    "window_number": 15,
+    "summary": "Conversation segment 1400\u20131500.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0016",
+    "checkpoint_type": "message",
+    "start_msg_idx": 1500,
+    "end_msg_idx": 1600,
+    "topic_number": null,
+    "window_number": 16,
+    "summary": "Conversation segment 1500\u20131600.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0017",
+    "checkpoint_type": "message",
+    "start_msg_idx": 1600,
+    "end_msg_idx": 1700,
+    "topic_number": null,
+    "window_number": 17,
+    "summary": "Conversation segment 1600\u20131700.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0018",
+    "checkpoint_type": "message",
+    "start_msg_idx": 1700,
+    "end_msg_idx": 1800,
+    "topic_number": null,
+    "window_number": 18,
+    "summary": "Conversation segment 1700\u20131800.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0019",
+    "checkpoint_type": "message",
+    "start_msg_idx": 1800,
+    "end_msg_idx": 1900,
+    "topic_number": null,
+    "window_number": 19,
+    "summary": "Conversation segment 1800\u20131900.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0020",
+    "checkpoint_type": "message",
+    "start_msg_idx": 1900,
+    "end_msg_idx": 2000,
+    "topic_number": null,
+    "window_number": 20,
+    "summary": "Conversation segment 1900\u20132000.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0021",
+    "checkpoint_type": "message",
+    "start_msg_idx": 2000,
+    "end_msg_idx": 2100,
+    "topic_number": null,
+    "window_number": 21,
+    "summary": "Conversation segment 2000\u20132100.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0022",
+    "checkpoint_type": "message",
+    "start_msg_idx": 2100,
+    "end_msg_idx": 2200,
+    "topic_number": null,
+    "window_number": 22,
+    "summary": "Conversation segment 2100\u20132200.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0023",
+    "checkpoint_type": "message",
+    "start_msg_idx": 2200,
+    "end_msg_idx": 2300,
+    "topic_number": null,
+    "window_number": 23,
+    "summary": "Conversation segment 2200\u20132300.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0024",
+    "checkpoint_type": "message",
+    "start_msg_idx": 2300,
+    "end_msg_idx": 2400,
+    "topic_number": null,
+    "window_number": 24,
+    "summary": "Conversation segment 2300\u20132400.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0025",
+    "checkpoint_type": "message",
+    "start_msg_idx": 2400,
+    "end_msg_idx": 2500,
+    "topic_number": null,
+    "window_number": 25,
+    "summary": "Conversation segment 2400\u20132500.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0026",
+    "checkpoint_type": "message",
+    "start_msg_idx": 2500,
+    "end_msg_idx": 2600,
+    "topic_number": null,
+    "window_number": 26,
+    "summary": "Conversation segment 2500\u20132600.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0027",
+    "checkpoint_type": "message",
+    "start_msg_idx": 2600,
+    "end_msg_idx": 2700,
+    "topic_number": null,
+    "window_number": 27,
+    "summary": "Conversation segment 2600\u20132700.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0028",
+    "checkpoint_type": "message",
+    "start_msg_idx": 2700,
+    "end_msg_idx": 2800,
+    "topic_number": null,
+    "window_number": 28,
+    "summary": "Conversation segment 2700\u20132800.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0029",
+    "checkpoint_type": "message",
+    "start_msg_idx": 2800,
+    "end_msg_idx": 2900,
+    "topic_number": null,
+    "window_number": 29,
+    "summary": "Conversation segment 2800\u20132900.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0030",
+    "checkpoint_type": "message",
+    "start_msg_idx": 2900,
+    "end_msg_idx": 3000,
+    "topic_number": null,
+    "window_number": 30,
+    "summary": "Conversation segment 2900\u20133000.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0031",
+    "checkpoint_type": "message",
+    "start_msg_idx": 3000,
+    "end_msg_idx": 3100,
+    "topic_number": null,
+    "window_number": 31,
+    "summary": "Conversation segment 3000\u20133100.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0032",
+    "checkpoint_type": "message",
+    "start_msg_idx": 3100,
+    "end_msg_idx": 3200,
+    "topic_number": null,
+    "window_number": 32,
+    "summary": "Conversation segment 3100\u20133200.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0033",
+    "checkpoint_type": "message",
+    "start_msg_idx": 3200,
+    "end_msg_idx": 3300,
+    "topic_number": null,
+    "window_number": 33,
+    "summary": "Conversation segment 3200\u20133300.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0034",
+    "checkpoint_type": "message",
+    "start_msg_idx": 3300,
+    "end_msg_idx": 3400,
+    "topic_number": null,
+    "window_number": 34,
+    "summary": "Conversation segment 3300\u20133400.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0035",
+    "checkpoint_type": "message",
+    "start_msg_idx": 3400,
+    "end_msg_idx": 3500,
+    "topic_number": null,
+    "window_number": 35,
+    "summary": "Conversation segment 3400\u20133500.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0036",
+    "checkpoint_type": "message",
+    "start_msg_idx": 3500,
+    "end_msg_idx": 3600,
+    "topic_number": null,
+    "window_number": 36,
+    "summary": "Conversation segment 3500\u20133600.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0037",
+    "checkpoint_type": "message",
+    "start_msg_idx": 3600,
+    "end_msg_idx": 3700,
+    "topic_number": null,
+    "window_number": 37,
+    "summary": "Conversation segment 3600\u20133700.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0038",
+    "checkpoint_type": "message",
+    "start_msg_idx": 3700,
+    "end_msg_idx": 3800,
+    "topic_number": null,
+    "window_number": 38,
+    "summary": "Conversation segment 3700\u20133800.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0039",
+    "checkpoint_type": "message",
+    "start_msg_idx": 3800,
+    "end_msg_idx": 3900,
+    "topic_number": null,
+    "window_number": 39,
+    "summary": "Conversation segment 3800\u20133900.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0040",
+    "checkpoint_type": "message",
+    "start_msg_idx": 3900,
+    "end_msg_idx": 4000,
+    "topic_number": null,
+    "window_number": 40,
+    "summary": "Conversation segment 3900\u20134000.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0041",
+    "checkpoint_type": "message",
+    "start_msg_idx": 4000,
+    "end_msg_idx": 4100,
+    "topic_number": null,
+    "window_number": 41,
+    "summary": "Conversation segment 4000\u20134100.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0042",
+    "checkpoint_type": "message",
+    "start_msg_idx": 4100,
+    "end_msg_idx": 4200,
+    "topic_number": null,
+    "window_number": 42,
+    "summary": "Conversation segment 4100\u20134200.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0043",
+    "checkpoint_type": "message",
+    "start_msg_idx": 4200,
+    "end_msg_idx": 4300,
+    "topic_number": null,
+    "window_number": 43,
+    "summary": "Conversation segment 4200\u20134300.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0044",
+    "checkpoint_type": "message",
+    "start_msg_idx": 4300,
+    "end_msg_idx": 4400,
+    "topic_number": null,
+    "window_number": 44,
+    "summary": "Conversation segment 4300\u20134400.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0045",
+    "checkpoint_type": "message",
+    "start_msg_idx": 4400,
+    "end_msg_idx": 4500,
+    "topic_number": null,
+    "window_number": 45,
+    "summary": "Conversation segment 4400\u20134500.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0046",
+    "checkpoint_type": "message",
+    "start_msg_idx": 4500,
+    "end_msg_idx": 4600,
+    "topic_number": null,
+    "window_number": 46,
+    "summary": "Conversation segment 4500\u20134600.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0047",
+    "checkpoint_type": "message",
+    "start_msg_idx": 4600,
+    "end_msg_idx": 4700,
+    "topic_number": null,
+    "window_number": 47,
+    "summary": "Conversation segment 4600\u20134700.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0048",
+    "checkpoint_type": "message",
+    "start_msg_idx": 4700,
+    "end_msg_idx": 4800,
+    "topic_number": null,
+    "window_number": 48,
+    "summary": "Conversation segment 4700\u20134800.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0049",
+    "checkpoint_type": "message",
+    "start_msg_idx": 4800,
+    "end_msg_idx": 4900,
+    "topic_number": null,
+    "window_number": 49,
+    "summary": "Conversation segment 4800\u20134900.",
+    "key_themes": [],
+    "message_count": 100
+  },
+  {
+    "checkpoint_id": "msg_0050",
+    "checkpoint_type": "message",
+    "start_msg_idx": 4900,
+    "end_msg_idx": 5000,
+    "topic_number": null,
+    "window_number": 50,
+    "summary": "Conversation segment 4900\u20135000.",
+    "key_themes": [],
+    "message_count": 100
+  }
+]
